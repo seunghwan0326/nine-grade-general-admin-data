@@ -1,751 +1,735 @@
 {
   "schemaVersion": 1,
-  "packId": "daily_english_2026_12_05",
-  "date": "2026-12-05",
-  "title": "2026-12-05 취약 영어 자동 학습·퀴즈팩",
+  "packId": "daily_english_2026_12_06",
+  "date": "2026-12-06",
+  "title": "2026-12-06 취약 영어 자동 학습·퀴즈팩",
   "description": "검증 어휘 20개, 문장 10개, 연계 퀴즈 30개 · mode=verified_bank_spaced_review",
   "generationMode": "verified_bank_spaced_review",
   "newVocabularyCount": 0,
   "newSentenceCount": 0,
   "vocabulary": [
     {
-      "id": "eng_vocab_20261205_001",
-      "word": "govern",
-      "meaning": "통치하다",
+      "id": "eng_vocab_20261206_001",
+      "word": "depend",
+      "meaning": "의존하다",
       "partOfSpeech": "verb",
-      "pronunciationText": "govern",
-      "example": "The agency decided to govern the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 통치하다기로 결정했다.",
-      "memoryTip": "govern = 통치하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "pronunciationText": "depend",
+      "example": "The agency decided to depend the policy after reviewing the available evidence.",
+      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 의존하다기로 결정했다.",
+      "memoryTip": "depend = 의존하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
       "priority": "B",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_002",
-      "word": "improve",
-      "meaning": "개선하다",
-      "partOfSpeech": "verb",
-      "pronunciationText": "improve",
-      "example": "The agency decided to improve the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 개선하다기로 결정했다.",
-      "memoryTip": "improve = 개선하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
-      "priority": "B",
-      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
-    },
-    {
-      "id": "eng_vocab_20261205_003",
-      "word": "behavior",
-      "meaning": "행동",
-      "partOfSpeech": "noun",
-      "pronunciationText": "behavior",
-      "example": "Students should behavior the meaning of the word through a simple example.",
-      "translation": "학생들은 간단한 예문을 통해 그 단어의 의미를 행동.",
-      "memoryTip": "behavior = 행동; 뜻→발음→짧은 예문 순서로 3회 반복",
-      "priority": "F",
-      "level": "중학교 필수",
-      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)",
-      "sourceType": "foundation_curriculum_adapted"
-    },
-    {
-      "id": "eng_vocab_20261205_004",
-      "word": "recruit",
-      "meaning": "채용하다",
-      "partOfSpeech": "verb",
-      "pronunciationText": "recruit",
-      "example": "The agency decided to recruit the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 채용하다기로 결정했다.",
-      "memoryTip": "recruit = 채용하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
-      "priority": "B",
-      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
-    },
-    {
-      "id": "eng_vocab_20261205_005",
-      "word": "anticipate",
-      "meaning": "예상하다",
-      "partOfSpeech": "verb",
-      "pronunciationText": "anticipate",
-      "example": "The agency decided to anticipate the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 예상하다기로 결정했다.",
-      "memoryTip": "anticipate = 예상하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "id": "eng_vocab_20261206_002",
+      "word": "elicit",
+      "meaning": "이끌어 내다",
+      "example": "The agency used elicit in an official context.",
+      "translation": "기관은 공식적인 맥락에서 elicit를 사용했다.",
+      "memoryTip": "elicit와 뜻 이끌어 내다을 세 번 읽으세요.",
       "priority": "A",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_006",
-      "word": "private",
-      "meaning": "민간의",
+      "id": "eng_vocab_20261206_003",
+      "word": "general",
+      "meaning": "일반적인",
       "partOfSpeech": "adjective",
-      "pronunciationText": "private",
-      "example": "The committee considered the measure private under the current circumstances.",
-      "translation": "위원회는 현재 상황에서 그 조치가 민간의고 판단했다.",
-      "memoryTip": "private = 민간의; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "pronunciationText": "general",
+      "example": "The committee considered the measure general under the current circumstances.",
+      "translation": "위원회는 현재 상황에서 그 조치가 일반적인고 판단했다.",
+      "memoryTip": "general = 일반적인; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
       "priority": "C",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_007",
-      "word": "administer",
-      "meaning": "집행하다",
-      "partOfSpeech": "verb",
-      "pronunciationText": "administer",
-      "example": "The agency decided to administer the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 집행하다기로 결정했다.",
-      "memoryTip": "administer = 집행하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "id": "eng_vocab_20261206_004",
+      "word": "bolster",
+      "meaning": "강화하다",
+      "example": "The agency used bolster in an official context.",
+      "translation": "기관은 공식적인 맥락에서 bolster를 사용했다.",
+      "memoryTip": "bolster와 뜻 강화하다을 세 번 읽으세요.",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261206_005",
+      "word": "preclude",
+      "meaning": "불가능하게 하다",
+      "example": "The agency used preclude in an official context.",
+      "translation": "기관은 공식적인 맥락에서 preclude를 사용했다.",
+      "memoryTip": "preclude와 뜻 불가능하게 하다을 세 번 읽으세요.",
       "priority": "B",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_008",
-      "word": "compensate",
-      "meaning": "보상하다",
+      "id": "eng_vocab_20261206_006",
+      "word": "digitize",
+      "meaning": "디지털화하다",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "digitize",
+      "example": "The committee considered the measure digitize under the current circumstances.",
+      "translation": "위원회는 현재 상황에서 그 조치가 디지털화하다고 판단했다.",
+      "memoryTip": "digitize = 디지털화하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "priority": "C",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261206_007",
+      "word": "delegate",
+      "meaning": "위임하다",
       "partOfSpeech": "verb",
-      "pronunciationText": "compensate",
-      "example": "The agency decided to compensate the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 보상하다기로 결정했다.",
-      "memoryTip": "compensate = 보상하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "pronunciationText": "delegate",
+      "example": "The agency decided to delegate the policy after reviewing the available evidence.",
+      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 위임하다기로 결정했다.",
+      "memoryTip": "delegate = 위임하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "priority": "C",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261206_008",
+      "word": "accrue",
+      "meaning": "누적되다",
+      "example": "The agency used accrue in an official context.",
+      "translation": "기관은 공식적인 맥락에서 accrue를 사용했다.",
+      "memoryTip": "accrue와 뜻 누적되다을 세 번 읽으세요.",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261206_009",
+      "word": "arise",
+      "meaning": "발생하다",
+      "partOfSpeech": "verb",
+      "pronunciationText": "arise",
+      "example": "The agency decided to arise the policy after reviewing the available evidence.",
+      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 발생하다기로 결정했다.",
+      "memoryTip": "arise = 발생하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
       "priority": "B",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_009",
-      "word": "confer",
-      "meaning": "부여하다",
-      "example": "The agency used confer in an official context.",
-      "translation": "기관은 공식적인 맥락에서 confer를 사용했다.",
-      "memoryTip": "confer와 뜻 부여하다을 세 번 읽으세요.",
+      "id": "eng_vocab_20261206_010",
+      "word": "mandatory",
+      "meaning": "의무적인",
+      "example": "Attendance at the safety training is mandatory.",
+      "translation": "안전 교육 참석은 의무적이다.",
+      "memoryTip": "must와 같은 의미 영역으로 묶으세요.",
+      "priority": "B",
+      "pronunciationText": "mandatory",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261206_011",
+      "word": "feasible",
+      "meaning": "실행 가능한",
+      "example": "The committee found the proposal feasible.",
+      "translation": "위원회는 그 제안이 실행 가능하다고 판단했다.",
+      "memoryTip": "feasible = practical and possible.",
       "priority": "A",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_010",
-      "word": "curtail",
-      "meaning": "축소하다, 제한하다",
-      "example": "The agency used curtail in an official context.",
-      "translation": "기관은 공식적인 맥락에서 curtail를 사용했다.",
-      "memoryTip": "curtail와 뜻 축소하다, 제한하다을 세 번 읽으세요.",
-      "priority": "A",
-      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
-    },
-    {
-      "id": "eng_vocab_20261205_011",
-      "word": "threaten",
-      "meaning": "위협하다",
-      "partOfSpeech": "verb",
-      "pronunciationText": "threaten",
-      "example": "The agency decided to threaten the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 위협하다기로 결정했다.",
-      "memoryTip": "threaten = 위협하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "id": "eng_vocab_20261206_012",
+      "word": "tenure",
+      "meaning": "재임 기간",
+      "example": "Her tenure as director lasted four years.",
+      "translation": "그녀의 국장 재임 기간은 4년이었다.",
+      "memoryTip": "직위를 맡은 기간.",
       "priority": "B",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_012",
-      "word": "replace",
-      "meaning": "대체하다",
-      "partOfSpeech": "verb",
-      "pronunciationText": "replace",
-      "example": "The agency decided to replace the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 대체하다기로 결정했다.",
-      "memoryTip": "replace = 대체하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
-      "priority": "A",
-      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
-    },
-    {
-      "id": "eng_vocab_20261205_013",
-      "word": "notify",
-      "meaning": "통지하다",
-      "example": "Applicants will be notified by email.",
-      "translation": "신청자들은 이메일로 통지받을 것이다.",
-      "memoryTip": "notice와 같은 어근으로 연결하세요.",
+      "id": "eng_vocab_20261206_013",
+      "word": "retain",
+      "meaning": "유지하다",
+      "example": "Please retain a copy of the receipt.",
+      "translation": "영수증 사본을 보관하세요.",
+      "memoryTip": "keep의 격식 표현입니다.",
       "priority": "B",
-      "pronunciationText": "notify",
+      "pronunciationText": "retain",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_014",
-      "word": "abate",
-      "meaning": "약화되다, 줄어들다",
-      "example": "The agency used abate in an official context.",
-      "translation": "기관은 공식적인 맥락에서 abate를 사용했다.",
-      "memoryTip": "abate와 뜻 약화되다, 줄어들다을 세 번 읽으세요.",
-      "priority": "A",
+      "id": "eng_vocab_20261206_014",
+      "word": "verify",
+      "meaning": "확인하다",
+      "example": "The clerk verified the applicant's identity.",
+      "translation": "직원은 신청자의 신원을 확인했다.",
+      "memoryTip": "verify=사실 여부를 확인하다.",
+      "priority": "B",
+      "pronunciationText": "verify",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_015",
-      "word": "apportion",
-      "meaning": "배분하다",
-      "example": "The agency used apportion in an official context.",
-      "translation": "기관은 공식적인 맥락에서 apportion를 사용했다.",
-      "memoryTip": "apportion와 뜻 배분하다을 세 번 읽으세요.",
-      "priority": "A",
-      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
-    },
-    {
-      "id": "eng_vocab_20261205_016",
-      "word": "ensure",
-      "meaning": "보장하다",
+      "id": "eng_vocab_20261206_015",
+      "word": "increase",
+      "meaning": "증가시키다",
       "partOfSpeech": "verb",
-      "pronunciationText": "ensure",
-      "example": "The agency decided to ensure the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 보장하다기로 결정했다.",
-      "memoryTip": "ensure = 보장하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "pronunciationText": "increase",
+      "example": "The agency decided to increase the policy after reviewing the available evidence.",
+      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 증가시키다기로 결정했다.",
+      "memoryTip": "increase = 증가시키다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
       "priority": "A",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_017",
-      "word": "oppose",
-      "meaning": "반대하다",
-      "partOfSpeech": "verb",
-      "pronunciationText": "oppose",
-      "example": "The agency decided to oppose the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 반대하다기로 결정했다.",
-      "memoryTip": "oppose = 반대하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "id": "eng_vocab_20261206_016",
+      "word": "precise",
+      "meaning": "정밀한",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "precise",
+      "example": "The committee considered the measure precise under the current circumstances.",
+      "translation": "위원회는 현재 상황에서 그 조치가 정밀한고 판단했다.",
+      "memoryTip": "precise = 정밀한; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "priority": "C",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261206_017",
+      "word": "amend",
+      "meaning": "개정하다",
+      "example": "The council amended the regulation after public feedback.",
+      "translation": "의회는 시민 의견을 반영해 규정을 개정했다.",
+      "memoryTip": "amend는 법·규정·문서를 고친다는 뜻입니다.",
+      "priority": "A",
+      "pronunciationText": "amend",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261206_018",
+      "word": "circumscribe",
+      "meaning": "제한하다",
+      "example": "The agency used circumscribe in an official context.",
+      "translation": "기관은 공식적인 맥락에서 circumscribe를 사용했다.",
+      "memoryTip": "circumscribe와 뜻 제한하다을 세 번 읽으세요.",
       "priority": "A",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_018",
-      "word": "adopt",
-      "meaning": "채택하다",
-      "partOfSpeech": "verb",
-      "pronunciationText": "adopt",
-      "example": "The agency decided to adopt the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 채택하다기로 결정했다.",
-      "memoryTip": "adopt = 채택하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
+      "id": "eng_vocab_20261206_019",
+      "word": "annul",
+      "meaning": "무효로 하다",
+      "example": "The agency used annul in an official context.",
+      "translation": "기관은 공식적인 맥락에서 annul를 사용했다.",
+      "memoryTip": "annul와 뜻 무효로 하다을 세 번 읽으세요.",
       "priority": "A",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_vocab_20261205_019",
-      "word": "develop",
-      "meaning": "발전시키다",
-      "partOfSpeech": "verb",
-      "pronunciationText": "develop",
-      "example": "Students should develop the meaning of the word through a simple example.",
-      "translation": "학생들은 간단한 예문을 통해 그 단어의 의미를 발전시키다.",
-      "memoryTip": "develop = 발전시키다; 뜻→발음→짧은 예문 순서로 3회 반복",
-      "priority": "F",
-      "level": "중학교 필수",
-      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)",
-      "sourceType": "foundation_curriculum_adapted"
-    },
-    {
-      "id": "eng_vocab_20261205_020",
-      "word": "illustrate",
-      "meaning": "설명하다",
-      "partOfSpeech": "verb",
-      "pronunciationText": "illustrate",
-      "example": "The agency decided to illustrate the policy after reviewing the available evidence.",
-      "translation": "그 기관은 이용 가능한 근거를 검토한 뒤 정책을 설명하다기로 결정했다.",
-      "memoryTip": "illustrate = 설명하다; 행정·정책 문맥의 예문과 함께 소리 내어 3회 반복",
-      "priority": "A",
+      "id": "eng_vocab_20261206_020",
+      "word": "submit",
+      "meaning": "제출하다",
+      "example": "Please submit the form by Friday.",
+      "translation": "금요일까지 양식을 제출하세요.",
+      "memoryTip": "submit A by 날짜 구조를 기억하세요.",
+      "priority": "B",
+      "pronunciationText": "submit",
       "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
     }
   ],
   "sentences": [
     {
-      "id": "eng_sentence_20261205_001",
-      "text": "Your application has been received and is now under review.",
-      "translation": "신청서가 접수되었으며 현재 검토 중입니다.",
-      "speechText": "Your application has been received and is now under review.",
-      "pattern": "실무·생활영어 문장",
+      "id": "eng_sentence_20261206_001",
+      "text": "Would you check whether the attachment opens correctly?",
+      "translation": "첨부 파일이 제대로 열리는지 확인해 주시겠어요?",
+      "speechText": "Would you check whether the attachment opens correctly?",
+      "pattern": "공공기관·직장·생활영어",
       "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_sentence_20261205_002",
-      "text": "The meeting room has been moved to the third floor.",
-      "translation": "회의실이 3층으로 변경되었습니다.",
-      "speechText": "The meeting room has been moved to the third floor.",
-      "pattern": "실무·생활영어 문장",
+      "id": "eng_sentence_20261206_002",
+      "text": "You can track the application with the number printed on your receipt.",
+      "translation": "영수증에 인쇄된 번호로 신청 진행 상황을 조회할 수 있습니다.",
+      "speechText": "You can track the application with the number printed on your receipt.",
+      "pattern": "공공기관·직장·생활영어",
       "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_sentence_20261205_003",
-      "text": "The fee will be waived if you meet the eligibility requirements.",
-      "translation": "자격 요건을 충족하면 수수료가 면제됩니다.",
-      "speechText": "The fee will be waived if you meet the eligibility requirements.",
-      "pattern": "실무·생활영어 문장",
+      "id": "eng_sentence_20261206_003",
+      "text": "Visitors with appointments should arrive ten minutes before their scheduled time.",
+      "translation": "예약한 방문객은 예정 시각 10분 전에 도착해야 합니다.",
+      "speechText": "Visitors with appointments should arrive ten minutes before their scheduled time.",
+      "pattern": "공공기관·직장·생활영어",
       "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_sentence_20261205_004",
-      "text": "I would like to confirm the deadline for submitting additional evidence.",
-      "translation": "추가 증거 제출 기한을 확인하고 싶습니다.",
-      "speechText": "I would like to confirm the deadline for submitting additional evidence.",
-      "pattern": "실무·생활영어 문장",
+      "id": "eng_sentence_20261206_004",
+      "text": "The maintenance team will inspect the alarm after the building closes.",
+      "translation": "유지보수팀은 건물이 문을 닫은 뒤 경보 장치를 점검할 것입니다.",
+      "speechText": "The maintenance team will inspect the alarm after the building closes.",
+      "pattern": "공공기관·직장·생활영어",
       "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_sentence_20261205_005",
-      "text": "Could you resend the attachment in a format that I can open?",
-      "translation": "제가 열 수 있는 형식으로 첨부파일을 다시 보내 주시겠어요?",
-      "speechText": "Could you resend the attachment in a format that I can open?",
-      "pattern": "실무·생활영어 문장",
+      "id": "eng_sentence_20261206_005",
+      "text": "Please remove personal information before sharing the document.",
+      "translation": "문서를 공유하기 전에 개인정보를 삭제해 주세요.",
+      "speechText": "Please remove personal information before sharing the document.",
+      "pattern": "공공기관·직장·생활영어",
       "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_sentence_20261205_006",
-      "text": "Please let us know if you need an interpreter for the appointment.",
-      "translation": "예약 시 통역이 필요하면 알려 주세요.",
-      "speechText": "Please let us know if you need an interpreter for the appointment.",
-      "pattern": "실무·생활영어 문장",
+      "id": "eng_sentence_20261206_006",
+      "text": "The revised schedule leaves enough time for a safety review.",
+      "translation": "수정된 일정은 안전 검토를 위한 충분한 시간을 확보합니다.",
+      "speechText": "The revised schedule leaves enough time for a safety review.",
+      "pattern": "공공기관·직장·생활영어",
       "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_sentence_20261205_007",
-      "text": "The help desk will remain open until six o’clock this evening.",
-      "translation": "안내 데스크는 오늘 저녁 6시까지 운영됩니다.",
-      "speechText": "The help desk will remain open until six o’clock this evening.",
-      "pattern": "실무·생활영어 문장",
+      "id": "eng_sentence_20261206_007",
+      "text": "The public hearing has been postponed until the following Wednesday.",
+      "translation": "공청회가 다음 주 수요일로 연기되었습니다.",
+      "speechText": "The public hearing has been postponed until the following Wednesday.",
+      "pattern": "공공기관·직장·생활영어",
       "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_sentence_20261205_008",
-      "text": "The maintenance work may cause brief interruptions to the service.",
-      "translation": "유지보수 작업으로 서비스가 잠시 중단될 수 있습니다.",
-      "speechText": "The maintenance work may cause brief interruptions to the service.",
-      "pattern": "실무·생활영어 문장",
+      "id": "eng_sentence_20261206_008",
+      "text": "Keep the confirmation message until the refund reaches your account.",
+      "translation": "환불금이 계좌에 들어올 때까지 확인 메시지를 보관하세요.",
+      "speechText": "Keep the confirmation message until the refund reaches your account.",
+      "pattern": "공공기관·직장·생활영어",
       "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_sentence_20261205_009",
-      "text": "Please verify the document number before submitting the request.",
-      "translation": "요청을 제출하기 전에 문서 번호를 확인해 주세요.",
-      "speechText": "Please verify the document number before submitting the request.",
-      "pattern": "실무·생활영어 문장",
+      "id": "eng_sentence_20261206_009",
+      "text": "A replacement card is issued only after the lost card is suspended.",
+      "translation": "분실 카드를 정지한 뒤에만 재발급 카드가 발급됩니다.",
+      "speechText": "A replacement card is issued only after the lost card is suspended.",
+      "pattern": "공공기관·직장·생활영어",
       "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
     },
     {
-      "id": "eng_sentence_20261205_010",
-      "text": "Visitors must leave a photo ID at the security desk.",
-      "translation": "방문객은 보안 데스크에 사진이 있는 신분증을 맡겨야 합니다.",
-      "speechText": "Visitors must leave a photo ID at the security desk.",
-      "pattern": "실무·생활영어 문장",
+      "id": "eng_sentence_20261206_010",
+      "text": "Residents may submit comments either online or by regular mail.",
+      "translation": "주민들은 온라인이나 일반 우편으로 의견을 제출할 수 있습니다.",
+      "speechText": "Residents may submit comments either online or by regular mail.",
+      "pattern": "공공기관·직장·생활영어",
       "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
     }
   ],
   "quizQuestions": [
     {
-      "id": "eng_quiz_20261205_001",
+      "id": "eng_quiz_20261206_001",
       "type": "vocabulary",
-      "prompt": "다음 문장에서 'govern'의 뜻으로 가장 적절한 것은?\nThe agency decided to govern the policy after reviewing the available evidence.",
+      "prompt": "다음 문장에서 'depend'의 뜻으로 가장 적절한 것은?\nThe agency decided to depend the policy after reviewing the available evidence.",
       "choices": [
-        "약화되다, 줄어들다",
-        "통치하다",
-        "민간의",
-        "행동"
+        "발생하다",
+        "의존하다",
+        "확인하다",
+        "정밀한"
       ],
       "answer": 1,
-      "explanation": "'govern'는 '통치하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_001"
+      "explanation": "'depend'는 '의존하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_001"
     },
     {
-      "id": "eng_quiz_20261205_002",
+      "id": "eng_quiz_20261206_002",
       "type": "vocabulary",
-      "prompt": "다음 문장에서 'improve'의 뜻으로 가장 적절한 것은?\nThe agency decided to improve the policy after reviewing the available evidence.",
+      "prompt": "다음 문장에서 'elicit'의 뜻으로 가장 적절한 것은?\nThe agency used elicit in an official context.",
       "choices": [
-        "집행하다",
-        "약화되다, 줄어들다",
-        "개선하다",
-        "예상하다"
-      ],
-      "answer": 2,
-      "explanation": "'improve'는 '개선하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_002"
-    },
-    {
-      "id": "eng_quiz_20261205_003",
-      "type": "vocabulary",
-      "prompt": "다음 문장에서 'behavior'의 뜻으로 가장 적절한 것은?\nStudents should behavior the meaning of the word through a simple example.",
-      "choices": [
-        "설명하다",
-        "약화되다, 줄어들다",
-        "행동",
-        "민간의"
-      ],
-      "answer": 2,
-      "explanation": "'behavior'는 '행동'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_003"
-    },
-    {
-      "id": "eng_quiz_20261205_004",
-      "type": "vocabulary",
-      "prompt": "다음 문장에서 'recruit'의 뜻으로 가장 적절한 것은?\nThe agency decided to recruit the policy after reviewing the available evidence.",
-      "choices": [
-        "반대하다",
-        "위협하다",
-        "채용하다",
-        "예상하다"
-      ],
-      "answer": 2,
-      "explanation": "'recruit'는 '채용하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_004"
-    },
-    {
-      "id": "eng_quiz_20261205_005",
-      "type": "vocabulary",
-      "prompt": "다음 문장에서 'anticipate'의 뜻으로 가장 적절한 것은?\nThe agency decided to anticipate the policy after reviewing the available evidence.",
-      "choices": [
-        "축소하다, 제한하다",
-        "반대하다",
-        "대체하다",
-        "예상하다"
+        "무효로 하다",
+        "실행 가능한",
+        "증가시키다",
+        "이끌어 내다"
       ],
       "answer": 3,
-      "explanation": "'anticipate'는 '예상하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_005"
+      "explanation": "'elicit'는 '이끌어 내다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_002"
     },
     {
-      "id": "eng_quiz_20261205_006",
+      "id": "eng_quiz_20261206_003",
       "type": "vocabulary",
-      "prompt": "다음 문장에서 'private'의 뜻으로 가장 적절한 것은?\nThe committee considered the measure private under the current circumstances.",
+      "prompt": "다음 문장에서 'general'의 뜻으로 가장 적절한 것은?\nThe committee considered the measure general under the current circumstances.",
       "choices": [
-        "민간의",
-        "통치하다",
-        "보상하다",
-        "집행하다"
+        "의존하다",
+        "강화하다",
+        "증가시키다",
+        "일반적인"
+      ],
+      "answer": 3,
+      "explanation": "'general'는 '일반적인'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_003"
+    },
+    {
+      "id": "eng_quiz_20261206_004",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'bolster'의 뜻으로 가장 적절한 것은?\nThe agency used bolster in an official context.",
+      "choices": [
+        "유지하다",
+        "강화하다",
+        "누적되다",
+        "발생하다"
+      ],
+      "answer": 1,
+      "explanation": "'bolster'는 '강화하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_004"
+    },
+    {
+      "id": "eng_quiz_20261206_005",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'preclude'의 뜻으로 가장 적절한 것은?\nThe agency used preclude in an official context.",
+      "choices": [
+        "의존하다",
+        "불가능하게 하다",
+        "발생하다",
+        "일반적인"
+      ],
+      "answer": 1,
+      "explanation": "'preclude'는 '불가능하게 하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_005"
+    },
+    {
+      "id": "eng_quiz_20261206_006",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'digitize'의 뜻으로 가장 적절한 것은?\nThe committee considered the measure digitize under the current circumstances.",
+      "choices": [
+        "제출하다",
+        "디지털화하다",
+        "개정하다",
+        "불가능하게 하다"
+      ],
+      "answer": 1,
+      "explanation": "'digitize'는 '디지털화하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_006"
+    },
+    {
+      "id": "eng_quiz_20261206_007",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'delegate'의 뜻으로 가장 적절한 것은?\nThe agency decided to delegate the policy after reviewing the available evidence.",
+      "choices": [
+        "위임하다",
+        "강화하다",
+        "이끌어 내다",
+        "발생하다"
       ],
       "answer": 0,
-      "explanation": "'private'는 '민간의'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_006"
+      "explanation": "'delegate'는 '위임하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_007"
     },
     {
-      "id": "eng_quiz_20261205_007",
+      "id": "eng_quiz_20261206_008",
       "type": "vocabulary",
-      "prompt": "다음 문장에서 'administer'의 뜻으로 가장 적절한 것은?\nThe agency decided to administer the policy after reviewing the available evidence.",
+      "prompt": "다음 문장에서 'accrue'의 뜻으로 가장 적절한 것은?\nThe agency used accrue in an official context.",
       "choices": [
-        "부여하다",
-        "예상하다",
-        "통지하다",
-        "집행하다"
-      ],
-      "answer": 3,
-      "explanation": "'administer'는 '집행하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_007"
-    },
-    {
-      "id": "eng_quiz_20261205_008",
-      "type": "vocabulary",
-      "prompt": "다음 문장에서 'compensate'의 뜻으로 가장 적절한 것은?\nThe agency decided to compensate the policy after reviewing the available evidence.",
-      "choices": [
-        "약화되다, 줄어들다",
-        "배분하다",
-        "보상하다",
-        "대체하다"
-      ],
-      "answer": 2,
-      "explanation": "'compensate'는 '보상하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_008"
-    },
-    {
-      "id": "eng_quiz_20261205_009",
-      "type": "vocabulary",
-      "prompt": "다음 문장에서 'confer'의 뜻으로 가장 적절한 것은?\nThe agency used confer in an official context.",
-      "choices": [
-        "민간의",
-        "부여하다",
-        "위협하다",
-        "반대하다"
+        "정밀한",
+        "누적되다",
+        "개정하다",
+        "디지털화하다"
       ],
       "answer": 1,
-      "explanation": "'confer'는 '부여하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_009"
+      "explanation": "'accrue'는 '누적되다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_008"
     },
     {
-      "id": "eng_quiz_20261205_010",
+      "id": "eng_quiz_20261206_009",
       "type": "vocabulary",
-      "prompt": "다음 문장에서 'curtail'의 뜻으로 가장 적절한 것은?\nThe agency used curtail in an official context.",
+      "prompt": "다음 문장에서 'arise'의 뜻으로 가장 적절한 것은?\nThe agency decided to arise the policy after reviewing the available evidence.",
       "choices": [
-        "발전시키다",
-        "통지하다",
-        "축소하다, 제한하다",
-        "위협하다"
+        "불가능하게 하다",
+        "누적되다",
+        "발생하다",
+        "의무적인"
       ],
       "answer": 2,
-      "explanation": "'curtail'는 '축소하다, 제한하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_010"
+      "explanation": "'arise'는 '발생하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_009"
     },
     {
-      "id": "eng_quiz_20261205_011",
+      "id": "eng_quiz_20261206_010",
       "type": "vocabulary",
-      "prompt": "다음 문장에서 'threaten'의 뜻으로 가장 적절한 것은?\nThe agency decided to threaten the policy after reviewing the available evidence.",
+      "prompt": "다음 문장에서 'mandatory'의 뜻으로 가장 적절한 것은?\nAttendance at the safety training is mandatory.",
       "choices": [
-        "보장하다",
-        "보상하다",
-        "위협하다",
-        "발전시키다"
-      ],
-      "answer": 2,
-      "explanation": "'threaten'는 '위협하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_011"
-    },
-    {
-      "id": "eng_quiz_20261205_012",
-      "type": "vocabulary",
-      "prompt": "다음 문장에서 'replace'의 뜻으로 가장 적절한 것은?\nThe agency decided to replace the policy after reviewing the available evidence.",
-      "choices": [
-        "민간의",
-        "반대하다",
-        "보장하다",
-        "대체하다"
-      ],
-      "answer": 3,
-      "explanation": "'replace'는 '대체하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_012"
-    },
-    {
-      "id": "eng_quiz_20261205_013",
-      "type": "vocabulary",
-      "prompt": "다음 문장에서 'notify'의 뜻으로 가장 적절한 것은?\nApplicants will be notified by email.",
-      "choices": [
-        "대체하다",
-        "부여하다",
-        "통지하다",
-        "반대하다"
-      ],
-      "answer": 2,
-      "explanation": "'notify'는 '통지하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_013"
-    },
-    {
-      "id": "eng_quiz_20261205_014",
-      "type": "vocabulary",
-      "prompt": "다음 문장에서 'abate'의 뜻으로 가장 적절한 것은?\nThe agency used abate in an official context.",
-      "choices": [
-        "채용하다",
-        "약화되다, 줄어들다",
-        "축소하다, 제한하다",
-        "개선하다"
+        "제한하다",
+        "의무적인",
+        "유지하다",
+        "제출하다"
       ],
       "answer": 1,
-      "explanation": "'abate'는 '약화되다, 줄어들다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_014"
+      "explanation": "'mandatory'는 '의무적인'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_010"
     },
     {
-      "id": "eng_quiz_20261205_015",
+      "id": "eng_quiz_20261206_011",
       "type": "vocabulary",
-      "prompt": "다음 문장에서 'apportion'의 뜻으로 가장 적절한 것은?\nThe agency used apportion in an official context.",
+      "prompt": "다음 문장에서 'feasible'의 뜻으로 가장 적절한 것은?\nThe committee found the proposal feasible.",
       "choices": [
-        "통지하다",
-        "행동",
-        "배분하다",
-        "약화되다, 줄어들다"
+        "불가능하게 하다",
+        "의무적인",
+        "실행 가능한",
+        "강화하다"
       ],
       "answer": 2,
-      "explanation": "'apportion'는 '배분하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_015"
+      "explanation": "'feasible'는 '실행 가능한'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_011"
     },
     {
-      "id": "eng_quiz_20261205_016",
+      "id": "eng_quiz_20261206_012",
       "type": "vocabulary",
-      "prompt": "다음 문장에서 'ensure'의 뜻으로 가장 적절한 것은?\nThe agency decided to ensure the policy after reviewing the available evidence.",
+      "prompt": "다음 문장에서 'tenure'의 뜻으로 가장 적절한 것은?\nHer tenure as director lasted four years.",
       "choices": [
-        "반대하다",
-        "보장하다",
-        "통치하다",
-        "배분하다"
-      ],
-      "answer": 1,
-      "explanation": "'ensure'는 '보장하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_016"
-    },
-    {
-      "id": "eng_quiz_20261205_017",
-      "type": "vocabulary",
-      "prompt": "다음 문장에서 'oppose'의 뜻으로 가장 적절한 것은?\nThe agency decided to oppose the policy after reviewing the available evidence.",
-      "choices": [
-        "보상하다",
-        "발전시키다",
-        "반대하다",
-        "설명하다"
-      ],
-      "answer": 2,
-      "explanation": "'oppose'는 '반대하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_017"
-    },
-    {
-      "id": "eng_quiz_20261205_018",
-      "type": "vocabulary",
-      "prompt": "다음 문장에서 'adopt'의 뜻으로 가장 적절한 것은?\nThe agency decided to adopt the policy after reviewing the available evidence.",
-      "choices": [
-        "축소하다, 제한하다",
-        "발전시키다",
-        "보장하다",
-        "채택하다"
+        "개정하다",
+        "제출하다",
+        "디지털화하다",
+        "재임 기간"
       ],
       "answer": 3,
-      "explanation": "'adopt'는 '채택하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_018"
+      "explanation": "'tenure'는 '재임 기간'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_012"
     },
     {
-      "id": "eng_quiz_20261205_019",
+      "id": "eng_quiz_20261206_013",
       "type": "vocabulary",
-      "prompt": "다음 문장에서 'develop'의 뜻으로 가장 적절한 것은?\nStudents should develop the meaning of the word through a simple example.",
+      "prompt": "다음 문장에서 'retain'의 뜻으로 가장 적절한 것은?\nPlease retain a copy of the receipt.",
       "choices": [
-        "발전시키다",
-        "보상하다",
-        "반대하다",
-        "개선하다"
+        "유지하다",
+        "재임 기간",
+        "제출하다",
+        "위임하다"
       ],
       "answer": 0,
-      "explanation": "'develop'는 '발전시키다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_019"
+      "explanation": "'retain'는 '유지하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_013"
     },
     {
-      "id": "eng_quiz_20261205_020",
+      "id": "eng_quiz_20261206_014",
       "type": "vocabulary",
-      "prompt": "다음 문장에서 'illustrate'의 뜻으로 가장 적절한 것은?\nThe agency decided to illustrate the policy after reviewing the available evidence.",
+      "prompt": "다음 문장에서 'verify'의 뜻으로 가장 적절한 것은?\nThe clerk verified the applicant's identity.",
       "choices": [
-        "약화되다, 줄어들다",
-        "설명하다",
-        "배분하다",
-        "축소하다, 제한하다"
+        "의존하다",
+        "확인하다",
+        "제출하다",
+        "무효로 하다"
       ],
       "answer": 1,
-      "explanation": "'illustrate'는 '설명하다'라는 뜻이다.",
-      "relatedItemId": "eng_vocab_20261205_020"
+      "explanation": "'verify'는 '확인하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_014"
     },
     {
-      "id": "eng_quiz_20261205_021",
-      "type": "sentence",
-      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nYour application has been received and is now under review.",
+      "id": "eng_quiz_20261206_015",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'increase'의 뜻으로 가장 적절한 것은?\nThe agency decided to increase the policy after reviewing the available evidence.",
       "choices": [
-        "예약 시 통역이 필요하면 알려 주세요.",
-        "신청서가 접수되었으며 현재 검토 중입니다.",
-        "제가 열 수 있는 형식으로 첨부파일을 다시 보내 주시겠어요?",
-        "추가 증거 제출 기한을 확인하고 싶습니다."
+        "증가시키다",
+        "제출하다",
+        "개정하다",
+        "발생하다"
+      ],
+      "answer": 0,
+      "explanation": "'increase'는 '증가시키다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_015"
+    },
+    {
+      "id": "eng_quiz_20261206_016",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'precise'의 뜻으로 가장 적절한 것은?\nThe committee considered the measure precise under the current circumstances.",
+      "choices": [
+        "의존하다",
+        "정밀한",
+        "불가능하게 하다",
+        "누적되다"
       ],
       "answer": 1,
-      "explanation": "신청서가 접수되었으며 현재 검토 중입니다.",
-      "relatedItemId": "eng_sentence_20261205_001"
+      "explanation": "'precise'는 '정밀한'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_016"
     },
     {
-      "id": "eng_quiz_20261205_022",
-      "type": "sentence",
-      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nThe meeting room has been moved to the third floor.",
+      "id": "eng_quiz_20261206_017",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'amend'의 뜻으로 가장 적절한 것은?\nThe council amended the regulation after public feedback.",
       "choices": [
-        "회의실이 3층으로 변경되었습니다.",
-        "제가 열 수 있는 형식으로 첨부파일을 다시 보내 주시겠어요?",
-        "자격 요건을 충족하면 수수료가 면제됩니다.",
-        "안내 데스크는 오늘 저녁 6시까지 운영됩니다."
-      ],
-      "answer": 0,
-      "explanation": "회의실이 3층으로 변경되었습니다.",
-      "relatedItemId": "eng_sentence_20261205_002"
-    },
-    {
-      "id": "eng_quiz_20261205_023",
-      "type": "sentence",
-      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nThe fee will be waived if you meet the eligibility requirements.",
-      "choices": [
-        "자격 요건을 충족하면 수수료가 면제됩니다.",
-        "예약 시 통역이 필요하면 알려 주세요.",
-        "회의실이 3층으로 변경되었습니다.",
-        "안내 데스크는 오늘 저녁 6시까지 운영됩니다."
-      ],
-      "answer": 0,
-      "explanation": "자격 요건을 충족하면 수수료가 면제됩니다.",
-      "relatedItemId": "eng_sentence_20261205_003"
-    },
-    {
-      "id": "eng_quiz_20261205_024",
-      "type": "sentence",
-      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nI would like to confirm the deadline for submitting additional evidence.",
-      "choices": [
-        "회의실이 3층으로 변경되었습니다.",
-        "추가 증거 제출 기한을 확인하고 싶습니다.",
-        "제가 열 수 있는 형식으로 첨부파일을 다시 보내 주시겠어요?",
-        "예약 시 통역이 필요하면 알려 주세요."
-      ],
-      "answer": 1,
-      "explanation": "추가 증거 제출 기한을 확인하고 싶습니다.",
-      "relatedItemId": "eng_sentence_20261205_004"
-    },
-    {
-      "id": "eng_quiz_20261205_025",
-      "type": "sentence",
-      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nCould you resend the attachment in a format that I can open?",
-      "choices": [
-        "제가 열 수 있는 형식으로 첨부파일을 다시 보내 주시겠어요?",
-        "회의실이 3층으로 변경되었습니다.",
-        "방문객은 보안 데스크에 사진이 있는 신분증을 맡겨야 합니다.",
-        "자격 요건을 충족하면 수수료가 면제됩니다."
-      ],
-      "answer": 0,
-      "explanation": "제가 열 수 있는 형식으로 첨부파일을 다시 보내 주시겠어요?",
-      "relatedItemId": "eng_sentence_20261205_005"
-    },
-    {
-      "id": "eng_quiz_20261205_026",
-      "type": "sentence",
-      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nPlease let us know if you need an interpreter for the appointment.",
-      "choices": [
-        "회의실이 3층으로 변경되었습니다.",
-        "유지보수 작업으로 서비스가 잠시 중단될 수 있습니다.",
-        "예약 시 통역이 필요하면 알려 주세요.",
-        "방문객은 보안 데스크에 사진이 있는 신분증을 맡겨야 합니다."
-      ],
-      "answer": 2,
-      "explanation": "예약 시 통역이 필요하면 알려 주세요.",
-      "relatedItemId": "eng_sentence_20261205_006"
-    },
-    {
-      "id": "eng_quiz_20261205_027",
-      "type": "sentence",
-      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nThe help desk will remain open until six o’clock this evening.",
-      "choices": [
-        "요청을 제출하기 전에 문서 번호를 확인해 주세요.",
-        "자격 요건을 충족하면 수수료가 면제됩니다.",
-        "방문객은 보안 데스크에 사진이 있는 신분증을 맡겨야 합니다.",
-        "안내 데스크는 오늘 저녁 6시까지 운영됩니다."
+        "이끌어 내다",
+        "무효로 하다",
+        "유지하다",
+        "개정하다"
       ],
       "answer": 3,
-      "explanation": "안내 데스크는 오늘 저녁 6시까지 운영됩니다.",
-      "relatedItemId": "eng_sentence_20261205_007"
+      "explanation": "'amend'는 '개정하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_017"
     },
     {
-      "id": "eng_quiz_20261205_028",
-      "type": "sentence",
-      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nThe maintenance work may cause brief interruptions to the service.",
+      "id": "eng_quiz_20261206_018",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'circumscribe'의 뜻으로 가장 적절한 것은?\nThe agency used circumscribe in an official context.",
       "choices": [
-        "자격 요건을 충족하면 수수료가 면제됩니다.",
-        "제가 열 수 있는 형식으로 첨부파일을 다시 보내 주시겠어요?",
-        "유지보수 작업으로 서비스가 잠시 중단될 수 있습니다.",
-        "예약 시 통역이 필요하면 알려 주세요."
+        "위임하다",
+        "재임 기간",
+        "제한하다",
+        "실행 가능한"
       ],
       "answer": 2,
-      "explanation": "유지보수 작업으로 서비스가 잠시 중단될 수 있습니다.",
-      "relatedItemId": "eng_sentence_20261205_008"
+      "explanation": "'circumscribe'는 '제한하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_018"
     },
     {
-      "id": "eng_quiz_20261205_029",
-      "type": "sentence",
-      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nPlease verify the document number before submitting the request.",
+      "id": "eng_quiz_20261206_019",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'annul'의 뜻으로 가장 적절한 것은?\nThe agency used annul in an official context.",
       "choices": [
-        "유지보수 작업으로 서비스가 잠시 중단될 수 있습니다.",
-        "방문객은 보안 데스크에 사진이 있는 신분증을 맡겨야 합니다.",
-        "신청서가 접수되었으며 현재 검토 중입니다.",
-        "요청을 제출하기 전에 문서 번호를 확인해 주세요."
+        "무효로 하다",
+        "유지하다",
+        "증가시키다",
+        "의존하다"
       ],
-      "answer": 3,
-      "explanation": "요청을 제출하기 전에 문서 번호를 확인해 주세요.",
-      "relatedItemId": "eng_sentence_20261205_009"
+      "answer": 0,
+      "explanation": "'annul'는 '무효로 하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_019"
     },
     {
-      "id": "eng_quiz_20261205_030",
-      "type": "sentence",
-      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nVisitors must leave a photo ID at the security desk.",
+      "id": "eng_quiz_20261206_020",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'submit'의 뜻으로 가장 적절한 것은?\nPlease submit the form by Friday.",
       "choices": [
-        "회의실이 3층으로 변경되었습니다.",
-        "방문객은 보안 데스크에 사진이 있는 신분증을 맡겨야 합니다.",
-        "유지보수 작업으로 서비스가 잠시 중단될 수 있습니다.",
-        "요청을 제출하기 전에 문서 번호를 확인해 주세요."
+        "의무적인",
+        "제출하다",
+        "개정하다",
+        "무효로 하다"
       ],
       "answer": 1,
-      "explanation": "방문객은 보안 데스크에 사진이 있는 신분증을 맡겨야 합니다.",
-      "relatedItemId": "eng_sentence_20261205_010"
+      "explanation": "'submit'는 '제출하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261206_020"
+    },
+    {
+      "id": "eng_quiz_20261206_021",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nWould you check whether the attachment opens correctly?",
+      "choices": [
+        "첨부 파일이 제대로 열리는지 확인해 주시겠어요?",
+        "예약한 방문객은 예정 시각 10분 전에 도착해야 합니다.",
+        "수정된 일정은 안전 검토를 위한 충분한 시간을 확보합니다.",
+        "분실 카드를 정지한 뒤에만 재발급 카드가 발급됩니다."
+      ],
+      "answer": 0,
+      "explanation": "첨부 파일이 제대로 열리는지 확인해 주시겠어요?",
+      "relatedItemId": "eng_sentence_20261206_001"
+    },
+    {
+      "id": "eng_quiz_20261206_022",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nYou can track the application with the number printed on your receipt.",
+      "choices": [
+        "예약한 방문객은 예정 시각 10분 전에 도착해야 합니다.",
+        "문서를 공유하기 전에 개인정보를 삭제해 주세요.",
+        "영수증에 인쇄된 번호로 신청 진행 상황을 조회할 수 있습니다.",
+        "주민들은 온라인이나 일반 우편으로 의견을 제출할 수 있습니다."
+      ],
+      "answer": 2,
+      "explanation": "영수증에 인쇄된 번호로 신청 진행 상황을 조회할 수 있습니다.",
+      "relatedItemId": "eng_sentence_20261206_002"
+    },
+    {
+      "id": "eng_quiz_20261206_023",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nVisitors with appointments should arrive ten minutes before their scheduled time.",
+      "choices": [
+        "첨부 파일이 제대로 열리는지 확인해 주시겠어요?",
+        "예약한 방문객은 예정 시각 10분 전에 도착해야 합니다.",
+        "주민들은 온라인이나 일반 우편으로 의견을 제출할 수 있습니다.",
+        "환불금이 계좌에 들어올 때까지 확인 메시지를 보관하세요."
+      ],
+      "answer": 1,
+      "explanation": "예약한 방문객은 예정 시각 10분 전에 도착해야 합니다.",
+      "relatedItemId": "eng_sentence_20261206_003"
+    },
+    {
+      "id": "eng_quiz_20261206_024",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nThe maintenance team will inspect the alarm after the building closes.",
+      "choices": [
+        "분실 카드를 정지한 뒤에만 재발급 카드가 발급됩니다.",
+        "예약한 방문객은 예정 시각 10분 전에 도착해야 합니다.",
+        "유지보수팀은 건물이 문을 닫은 뒤 경보 장치를 점검할 것입니다.",
+        "환불금이 계좌에 들어올 때까지 확인 메시지를 보관하세요."
+      ],
+      "answer": 2,
+      "explanation": "유지보수팀은 건물이 문을 닫은 뒤 경보 장치를 점검할 것입니다.",
+      "relatedItemId": "eng_sentence_20261206_004"
+    },
+    {
+      "id": "eng_quiz_20261206_025",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nPlease remove personal information before sharing the document.",
+      "choices": [
+        "수정된 일정은 안전 검토를 위한 충분한 시간을 확보합니다.",
+        "문서를 공유하기 전에 개인정보를 삭제해 주세요.",
+        "공청회가 다음 주 수요일로 연기되었습니다.",
+        "유지보수팀은 건물이 문을 닫은 뒤 경보 장치를 점검할 것입니다."
+      ],
+      "answer": 1,
+      "explanation": "문서를 공유하기 전에 개인정보를 삭제해 주세요.",
+      "relatedItemId": "eng_sentence_20261206_005"
+    },
+    {
+      "id": "eng_quiz_20261206_026",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nThe revised schedule leaves enough time for a safety review.",
+      "choices": [
+        "주민들은 온라인이나 일반 우편으로 의견을 제출할 수 있습니다.",
+        "환불금이 계좌에 들어올 때까지 확인 메시지를 보관하세요.",
+        "예약한 방문객은 예정 시각 10분 전에 도착해야 합니다.",
+        "수정된 일정은 안전 검토를 위한 충분한 시간을 확보합니다."
+      ],
+      "answer": 3,
+      "explanation": "수정된 일정은 안전 검토를 위한 충분한 시간을 확보합니다.",
+      "relatedItemId": "eng_sentence_20261206_006"
+    },
+    {
+      "id": "eng_quiz_20261206_027",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nThe public hearing has been postponed until the following Wednesday.",
+      "choices": [
+        "공청회가 다음 주 수요일로 연기되었습니다.",
+        "주민들은 온라인이나 일반 우편으로 의견을 제출할 수 있습니다.",
+        "분실 카드를 정지한 뒤에만 재발급 카드가 발급됩니다.",
+        "수정된 일정은 안전 검토를 위한 충분한 시간을 확보합니다."
+      ],
+      "answer": 0,
+      "explanation": "공청회가 다음 주 수요일로 연기되었습니다.",
+      "relatedItemId": "eng_sentence_20261206_007"
+    },
+    {
+      "id": "eng_quiz_20261206_028",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nKeep the confirmation message until the refund reaches your account.",
+      "choices": [
+        "환불금이 계좌에 들어올 때까지 확인 메시지를 보관하세요.",
+        "첨부 파일이 제대로 열리는지 확인해 주시겠어요?",
+        "주민들은 온라인이나 일반 우편으로 의견을 제출할 수 있습니다.",
+        "공청회가 다음 주 수요일로 연기되었습니다."
+      ],
+      "answer": 0,
+      "explanation": "환불금이 계좌에 들어올 때까지 확인 메시지를 보관하세요.",
+      "relatedItemId": "eng_sentence_20261206_008"
+    },
+    {
+      "id": "eng_quiz_20261206_029",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nA replacement card is issued only after the lost card is suspended.",
+      "choices": [
+        "첨부 파일이 제대로 열리는지 확인해 주시겠어요?",
+        "유지보수팀은 건물이 문을 닫은 뒤 경보 장치를 점검할 것입니다.",
+        "분실 카드를 정지한 뒤에만 재발급 카드가 발급됩니다.",
+        "문서를 공유하기 전에 개인정보를 삭제해 주세요."
+      ],
+      "answer": 2,
+      "explanation": "분실 카드를 정지한 뒤에만 재발급 카드가 발급됩니다.",
+      "relatedItemId": "eng_sentence_20261206_009"
+    },
+    {
+      "id": "eng_quiz_20261206_030",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nResidents may submit comments either online or by regular mail.",
+      "choices": [
+        "수정된 일정은 안전 검토를 위한 충분한 시간을 확보합니다.",
+        "주민들은 온라인이나 일반 우편으로 의견을 제출할 수 있습니다.",
+        "분실 카드를 정지한 뒤에만 재발급 카드가 발급됩니다.",
+        "환불금이 계좌에 들어올 때까지 확인 메시지를 보관하세요."
+      ],
+      "answer": 1,
+      "explanation": "주민들은 온라인이나 일반 우편으로 의견을 제출할 수 있습니다.",
+      "relatedItemId": "eng_sentence_20261206_010"
     }
   ]
 }
