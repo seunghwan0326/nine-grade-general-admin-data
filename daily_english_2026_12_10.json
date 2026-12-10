@@ -1,0 +1,754 @@
+{
+  "schemaVersion": 1,
+  "packId": "daily_english_2026_12_10",
+  "date": "2026-12-10",
+  "title": "2026-12-10 취약 영어 자동 학습·퀴즈팩",
+  "description": "검증 어휘 20개, 문장 10개, 연계 퀴즈 30개 · mode=verified_bank_spaced_review",
+  "generationMode": "verified_bank_spaced_review",
+  "newVocabularyCount": 0,
+  "newSentenceCount": 0,
+  "vocabulary": [
+    {
+      "id": "eng_vocab_20261210_001",
+      "word": "ambiguous",
+      "meaning": "모호한",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "ambiguous",
+      "example": "The ambiguous wording caused different interpretations.",
+      "translation": "모호한 문구는 서로 다른 해석을 낳았다.",
+      "memoryTip": "ambiguous = 모호한; 뜻→예문→소리 내어 3회 반복",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_002",
+      "word": "stringent",
+      "meaning": "엄격한, 엄중한",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "stringent",
+      "example": "The agency introduced stringent controls to protect personal data.",
+      "translation": "그 기관은 개인정보를 보호하기 위해 엄격한 통제 조치를 도입했다.",
+      "memoryTip": "stringent = 엄격한, 엄중한; strict보다 강한 규제·기준을 떠올리기",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_003",
+      "word": "credible",
+      "meaning": "신뢰할 수 있는",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "credible",
+      "example": "A credible estimate must be supported by transparent data.",
+      "translation": "신뢰할 수 있는 추정치는 투명한 자료로 뒷받침되어야 한다.",
+      "memoryTip": "credit(신뢰)과 연결",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_004",
+      "word": "discretion",
+      "meaning": "재량",
+      "partOfSpeech": "noun",
+      "pronunciationText": "discretion",
+      "example": "Managers were given discretion to adjust work schedules.",
+      "translation": "관리자들은 근무 일정을 조정할 재량을 부여받았다.",
+      "memoryTip": "discretion = 재량; 뜻→예문→소리 내어 3회 반복",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_005",
+      "word": "dormant",
+      "meaning": "활동하지 않는, 잠재한",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "dormant",
+      "example": "The account remained dormant until the investigation reopened.",
+      "translation": "그 계정은 조사가 재개될 때까지 활동이 없었다.",
+      "memoryTip": "dormant volcano = 휴화산",
+      "priority": "B",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_006",
+      "word": "rectify",
+      "meaning": "바로잡다, 시정하다",
+      "partOfSpeech": "verb",
+      "pronunciationText": "rectify",
+      "example": "The agency acted quickly to rectify the reporting error.",
+      "translation": "그 기관은 보고 오류를 바로잡기 위해 신속히 조치했다.",
+      "memoryTip": "rectify = 바로잡다, 시정하다; 뜻→예문→소리 내어 3회 반복",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_007",
+      "word": "promulgate",
+      "meaning": "공포하다",
+      "example": "The ministry promulgated the revised regulation.",
+      "translation": "부처는 개정 규정을 공포했다.",
+      "memoryTip": "법령을 공식적으로 널리 알리는 장면을 떠올리세요.",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_008",
+      "word": "conspicuous",
+      "meaning": "눈에 잘 띄는",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "conspicuous",
+      "example": "Emergency exits should be marked with conspicuous signs.",
+      "translation": "비상구는 눈에 잘 띄는 표지로 표시해야 한다.",
+      "memoryTip": "conspicuous sign = 눈에 띄는 표지",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_009",
+      "word": "contingent",
+      "meaning": "~에 달려 있는, 조건부의",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "contingent",
+      "example": "Final approval is contingent on the completion of a safety review.",
+      "translation": "최종 승인은 안전 검토의 완료에 달려 있다.",
+      "memoryTip": "be contingent on = ~에 달려 있다",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_010",
+      "word": "fortuitous",
+      "meaning": "우연한, 뜻밖의",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "fortuitous",
+      "example": "A fortuitous meeting led to cooperation between the two agencies.",
+      "translation": "우연한 만남이 두 기관 간 협력으로 이어졌다.",
+      "memoryTip": "fortuitous: 우연한",
+      "priority": "B",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_011",
+      "word": "pervasive",
+      "meaning": "널리 퍼진",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "pervasive",
+      "example": "Digital technology has become pervasive in public administration.",
+      "translation": "디지털 기술은 공공행정 전반에 널리 퍼지게 되었다.",
+      "memoryTip": "pervasive = 널리 퍼진; 뜻→예문→소리 내어 3회 반복",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_012",
+      "word": "futile",
+      "meaning": "헛된, 소용없는",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "futile",
+      "example": "Further negotiation would be futile without reliable data.",
+      "translation": "신뢰할 수 있는 자료가 없다면 추가 협상은 소용없을 것이다.",
+      "memoryTip": "futile effort = 헛된 노력",
+      "priority": "B",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_013",
+      "word": "wane",
+      "meaning": "약해지다, 줄어들다",
+      "partOfSpeech": "verb",
+      "pronunciationText": "wane",
+      "example": "Public interest began to wane after the initial announcement.",
+      "translation": "첫 발표 이후 대중의 관심이 줄어들기 시작했다.",
+      "memoryTip": "wane: 약해지다",
+      "priority": "B",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_014",
+      "word": "elusive",
+      "meaning": "찾기 어려운, 파악하기 어려운",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "elusive",
+      "example": "A simple solution to the housing shortage remains elusive.",
+      "translation": "주택 부족에 대한 간단한 해결책은 여전히 찾기 어렵다.",
+      "memoryTip": "elude(피하다)→붙잡기 어려운",
+      "priority": "B",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_015",
+      "word": "abrogate",
+      "meaning": "폐지하다, 철폐하다",
+      "partOfSpeech": "verb",
+      "pronunciationText": "abrogate",
+      "example": "The council cannot abrogate the rule without following the required procedure.",
+      "translation": "의회는 필요한 절차를 따르지 않고 그 규칙을 폐지할 수 없다.",
+      "memoryTip": "abrogate: 폐지하다",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_016",
+      "word": "compelling",
+      "meaning": "설득력 있는, 강력한",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "compelling",
+      "example": "The report presented compelling evidence for revising the policy.",
+      "translation": "그 보고서는 정책을 수정해야 한다는 설득력 있는 근거를 제시했다.",
+      "memoryTip": "compel(강하게 이끌다)→마음을 끄는 설득력",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_017",
+      "word": "immutable",
+      "meaning": "불변의, 바꿀 수 없는",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "immutable",
+      "example": "Administrative procedures are not immutable and may evolve with technology.",
+      "translation": "행정 절차는 불변인 것이 아니며 기술과 함께 발전할 수 있다.",
+      "memoryTip": "immutable: 불변의",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_018",
+      "word": "unequivocal",
+      "meaning": "명백한, 애매하지 않은",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "unequivocal",
+      "example": "The notice gives an unequivocal deadline of August 20.",
+      "translation": "안내문은 8월 20일이라는 명백한 기한을 제시한다.",
+      "memoryTip": "unequivocal: 명백한",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_019",
+      "word": "arbitrary",
+      "meaning": "자의적인, 임의적인",
+      "partOfSpeech": "adjective",
+      "pronunciationText": "arbitrary",
+      "example": "The agency must explain its criteria to prevent arbitrary decisions.",
+      "translation": "그 기관은 자의적인 결정을 막기 위해 기준을 설명해야 한다.",
+      "memoryTip": "arbitrary rule = 자의적인 규칙",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_vocab_20261210_020",
+      "word": "corroborate",
+      "meaning": "뒷받침하다, 확증하다",
+      "partOfSpeech": "verb",
+      "pronunciationText": "corroborate",
+      "example": "Independent records corroborate the witness account.",
+      "translation": "독립적인 기록은 목격자의 진술을 뒷받침한다.",
+      "memoryTip": "corroborate = 뒷받침하다, 확증하다; 뜻→예문→소리 내어 3회 반복",
+      "priority": "A",
+      "sourceBasis": "저장소 누적 검증 어휘 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "eng_sentence_20261210_001",
+      "text": "Please keep the receipt until your request has been processed.",
+      "translation": "요청이 처리될 때까지 영수증을 보관해 주세요.",
+      "speechText": "Please keep the receipt until your request has been processed.",
+      "pattern": "실무·생활영어 문장",
+      "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_sentence_20261210_002",
+      "text": "Could you confirm whether my reservation was changed?",
+      "translation": "제 예약이 변경되었는지 확인해 주시겠어요?",
+      "speechText": "Could you confirm whether my reservation was changed?",
+      "pattern": "실무·생활영어 문장",
+      "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_sentence_20261210_003",
+      "text": "Applicants who miss the deadline must submit a new form.",
+      "translation": "기한을 놓친 신청자는 새 양식을 제출해야 합니다.",
+      "speechText": "Applicants who miss the deadline must submit a new form.",
+      "pattern": "실무·생활영어 문장",
+      "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_sentence_20261210_004",
+      "text": "Please attach a copy of your identification to the application.",
+      "translation": "신청서에 신분증 사본을 첨부해 주세요.",
+      "speechText": "Please attach a copy of your identification to the application.",
+      "pattern": "실무·생활영어 문장",
+      "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_sentence_20261210_005",
+      "text": "We will notify you as soon as the inspection is complete.",
+      "translation": "점검이 완료되는 즉시 알려 드리겠습니다.",
+      "speechText": "We will notify you as soon as the inspection is complete.",
+      "pattern": "실무·생활영어 문장",
+      "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_sentence_20261210_006",
+      "text": "Employees must report lost access cards without delay.",
+      "translation": "직원들은 출입 카드를 분실하면 지체 없이 신고해야 합니다.",
+      "speechText": "Employees must report lost access cards without delay.",
+      "pattern": "실무·생활영어 문장",
+      "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_sentence_20261210_007",
+      "text": "The elevator is unavailable while the safety test is in progress.",
+      "translation": "안전 검사가 진행되는 동안 엘리베이터를 이용할 수 없습니다.",
+      "speechText": "The elevator is unavailable while the safety test is in progress.",
+      "pattern": "실무·생활영어 문장",
+      "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_sentence_20261210_008",
+      "text": "The refund will be deposited within five business days.",
+      "translation": "환불금은 영업일 기준 5일 이내에 입금됩니다.",
+      "speechText": "The refund will be deposited within five business days.",
+      "pattern": "실무·생활영어 문장",
+      "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_sentence_20261210_009",
+      "text": "The service counter closes thirty minutes earlier on Fridays.",
+      "translation": "민원 창구는 금요일마다 30분 일찍 닫습니다.",
+      "speechText": "The service counter closes thirty minutes earlier on Fridays.",
+      "pattern": "실무·생활영어 문장",
+      "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    },
+    {
+      "id": "eng_sentence_20261210_010",
+      "text": "Would you mind forwarding this message to the facilities manager?",
+      "translation": "이 메시지를 시설 관리자에게 전달해 주시겠어요?",
+      "speechText": "Would you mind forwarding this message to the facilities manager?",
+      "pattern": "실무·생활영어 문장",
+      "sourceBasis": "저장소 누적 검증 문장 기반 자동 선택(미사용 우선·이후 간격 복습)"
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "eng_quiz_20261210_001",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'ambiguous'의 뜻으로 가장 적절한 것은?\nThe ambiguous wording caused different interpretations.",
+      "choices": [
+        "모호한",
+        "활동하지 않는, 잠재한",
+        "재량",
+        "찾기 어려운, 파악하기 어려운"
+      ],
+      "answer": 0,
+      "explanation": "'ambiguous'는 '모호한'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_001"
+    },
+    {
+      "id": "eng_quiz_20261210_002",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'stringent'의 뜻으로 가장 적절한 것은?\nThe agency introduced stringent controls to protect personal data.",
+      "choices": [
+        "엄격한, 엄중한",
+        "뒷받침하다, 확증하다",
+        "모호한",
+        "공포하다"
+      ],
+      "answer": 0,
+      "explanation": "'stringent'는 '엄격한, 엄중한'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_002"
+    },
+    {
+      "id": "eng_quiz_20261210_003",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'credible'의 뜻으로 가장 적절한 것은?\nA credible estimate must be supported by transparent data.",
+      "choices": [
+        "우연한, 뜻밖의",
+        "신뢰할 수 있는",
+        "뒷받침하다, 확증하다",
+        "폐지하다, 철폐하다"
+      ],
+      "answer": 1,
+      "explanation": "'credible'는 '신뢰할 수 있는'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_003"
+    },
+    {
+      "id": "eng_quiz_20261210_004",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'discretion'의 뜻으로 가장 적절한 것은?\nManagers were given discretion to adjust work schedules.",
+      "choices": [
+        "활동하지 않는, 잠재한",
+        "눈에 잘 띄는",
+        "재량",
+        "명백한, 애매하지 않은"
+      ],
+      "answer": 2,
+      "explanation": "'discretion'는 '재량'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_004"
+    },
+    {
+      "id": "eng_quiz_20261210_005",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'dormant'의 뜻으로 가장 적절한 것은?\nThe account remained dormant until the investigation reopened.",
+      "choices": [
+        "찾기 어려운, 파악하기 어려운",
+        "설득력 있는, 강력한",
+        "우연한, 뜻밖의",
+        "활동하지 않는, 잠재한"
+      ],
+      "answer": 3,
+      "explanation": "'dormant'는 '활동하지 않는, 잠재한'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_005"
+    },
+    {
+      "id": "eng_quiz_20261210_006",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'rectify'의 뜻으로 가장 적절한 것은?\nThe agency acted quickly to rectify the reporting error.",
+      "choices": [
+        "뒷받침하다, 확증하다",
+        "바로잡다, 시정하다",
+        "헛된, 소용없는",
+        "불변의, 바꿀 수 없는"
+      ],
+      "answer": 1,
+      "explanation": "'rectify'는 '바로잡다, 시정하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_006"
+    },
+    {
+      "id": "eng_quiz_20261210_007",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'promulgate'의 뜻으로 가장 적절한 것은?\nThe ministry promulgated the revised regulation.",
+      "choices": [
+        "공포하다",
+        "눈에 잘 띄는",
+        "뒷받침하다, 확증하다",
+        "재량"
+      ],
+      "answer": 0,
+      "explanation": "'promulgate'는 '공포하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_007"
+    },
+    {
+      "id": "eng_quiz_20261210_008",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'conspicuous'의 뜻으로 가장 적절한 것은?\nEmergency exits should be marked with conspicuous signs.",
+      "choices": [
+        "우연한, 뜻밖의",
+        "모호한",
+        "설득력 있는, 강력한",
+        "눈에 잘 띄는"
+      ],
+      "answer": 3,
+      "explanation": "'conspicuous'는 '눈에 잘 띄는'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_008"
+    },
+    {
+      "id": "eng_quiz_20261210_009",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'contingent'의 뜻으로 가장 적절한 것은?\nFinal approval is contingent on the completion of a safety review.",
+      "choices": [
+        "~에 달려 있는, 조건부의",
+        "자의적인, 임의적인",
+        "명백한, 애매하지 않은",
+        "널리 퍼진"
+      ],
+      "answer": 0,
+      "explanation": "'contingent'는 '~에 달려 있는, 조건부의'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_009"
+    },
+    {
+      "id": "eng_quiz_20261210_010",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'fortuitous'의 뜻으로 가장 적절한 것은?\nA fortuitous meeting led to cooperation between the two agencies.",
+      "choices": [
+        "재량",
+        "널리 퍼진",
+        "우연한, 뜻밖의",
+        "명백한, 애매하지 않은"
+      ],
+      "answer": 2,
+      "explanation": "'fortuitous'는 '우연한, 뜻밖의'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_010"
+    },
+    {
+      "id": "eng_quiz_20261210_011",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'pervasive'의 뜻으로 가장 적절한 것은?\nDigital technology has become pervasive in public administration.",
+      "choices": [
+        "찾기 어려운, 파악하기 어려운",
+        "신뢰할 수 있는",
+        "헛된, 소용없는",
+        "널리 퍼진"
+      ],
+      "answer": 3,
+      "explanation": "'pervasive'는 '널리 퍼진'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_011"
+    },
+    {
+      "id": "eng_quiz_20261210_012",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'futile'의 뜻으로 가장 적절한 것은?\nFurther negotiation would be futile without reliable data.",
+      "choices": [
+        "공포하다",
+        "헛된, 소용없는",
+        "폐지하다, 철폐하다",
+        "불변의, 바꿀 수 없는"
+      ],
+      "answer": 1,
+      "explanation": "'futile'는 '헛된, 소용없는'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_012"
+    },
+    {
+      "id": "eng_quiz_20261210_013",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'wane'의 뜻으로 가장 적절한 것은?\nPublic interest began to wane after the initial announcement.",
+      "choices": [
+        "약해지다, 줄어들다",
+        "널리 퍼진",
+        "우연한, 뜻밖의",
+        "모호한"
+      ],
+      "answer": 0,
+      "explanation": "'wane'는 '약해지다, 줄어들다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_013"
+    },
+    {
+      "id": "eng_quiz_20261210_014",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'elusive'의 뜻으로 가장 적절한 것은?\nA simple solution to the housing shortage remains elusive.",
+      "choices": [
+        "눈에 잘 띄는",
+        "폐지하다, 철폐하다",
+        "불변의, 바꿀 수 없는",
+        "찾기 어려운, 파악하기 어려운"
+      ],
+      "answer": 3,
+      "explanation": "'elusive'는 '찾기 어려운, 파악하기 어려운'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_014"
+    },
+    {
+      "id": "eng_quiz_20261210_015",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'abrogate'의 뜻으로 가장 적절한 것은?\nThe council cannot abrogate the rule without following the required procedure.",
+      "choices": [
+        "폐지하다, 철폐하다",
+        "바로잡다, 시정하다",
+        "재량",
+        "~에 달려 있는, 조건부의"
+      ],
+      "answer": 0,
+      "explanation": "'abrogate'는 '폐지하다, 철폐하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_015"
+    },
+    {
+      "id": "eng_quiz_20261210_016",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'compelling'의 뜻으로 가장 적절한 것은?\nThe report presented compelling evidence for revising the policy.",
+      "choices": [
+        "재량",
+        "활동하지 않는, 잠재한",
+        "뒷받침하다, 확증하다",
+        "설득력 있는, 강력한"
+      ],
+      "answer": 3,
+      "explanation": "'compelling'는 '설득력 있는, 강력한'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_016"
+    },
+    {
+      "id": "eng_quiz_20261210_017",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'immutable'의 뜻으로 가장 적절한 것은?\nAdministrative procedures are not immutable and may evolve with technology.",
+      "choices": [
+        "자의적인, 임의적인",
+        "불변의, 바꿀 수 없는",
+        "바로잡다, 시정하다",
+        "재량"
+      ],
+      "answer": 1,
+      "explanation": "'immutable'는 '불변의, 바꿀 수 없는'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_017"
+    },
+    {
+      "id": "eng_quiz_20261210_018",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'unequivocal'의 뜻으로 가장 적절한 것은?\nThe notice gives an unequivocal deadline of August 20.",
+      "choices": [
+        "신뢰할 수 있는",
+        "모호한",
+        "명백한, 애매하지 않은",
+        "약해지다, 줄어들다"
+      ],
+      "answer": 2,
+      "explanation": "'unequivocal'는 '명백한, 애매하지 않은'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_018"
+    },
+    {
+      "id": "eng_quiz_20261210_019",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'arbitrary'의 뜻으로 가장 적절한 것은?\nThe agency must explain its criteria to prevent arbitrary decisions.",
+      "choices": [
+        "재량",
+        "~에 달려 있는, 조건부의",
+        "자의적인, 임의적인",
+        "설득력 있는, 강력한"
+      ],
+      "answer": 2,
+      "explanation": "'arbitrary'는 '자의적인, 임의적인'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_019"
+    },
+    {
+      "id": "eng_quiz_20261210_020",
+      "type": "vocabulary",
+      "prompt": "다음 문장에서 'corroborate'의 뜻으로 가장 적절한 것은?\nIndependent records corroborate the witness account.",
+      "choices": [
+        "널리 퍼진",
+        "불변의, 바꿀 수 없는",
+        "바로잡다, 시정하다",
+        "뒷받침하다, 확증하다"
+      ],
+      "answer": 3,
+      "explanation": "'corroborate'는 '뒷받침하다, 확증하다'라는 뜻이다.",
+      "relatedItemId": "eng_vocab_20261210_020"
+    },
+    {
+      "id": "eng_quiz_20261210_021",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nPlease keep the receipt until your request has been processed.",
+      "choices": [
+        "요청이 처리될 때까지 영수증을 보관해 주세요.",
+        "이 메시지를 시설 관리자에게 전달해 주시겠어요?",
+        "환불금은 영업일 기준 5일 이내에 입금됩니다.",
+        "안전 검사가 진행되는 동안 엘리베이터를 이용할 수 없습니다."
+      ],
+      "answer": 0,
+      "explanation": "요청이 처리될 때까지 영수증을 보관해 주세요.",
+      "relatedItemId": "eng_sentence_20261210_001"
+    },
+    {
+      "id": "eng_quiz_20261210_022",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nCould you confirm whether my reservation was changed?",
+      "choices": [
+        "안전 검사가 진행되는 동안 엘리베이터를 이용할 수 없습니다.",
+        "신청서에 신분증 사본을 첨부해 주세요.",
+        "이 메시지를 시설 관리자에게 전달해 주시겠어요?",
+        "제 예약이 변경되었는지 확인해 주시겠어요?"
+      ],
+      "answer": 3,
+      "explanation": "제 예약이 변경되었는지 확인해 주시겠어요?",
+      "relatedItemId": "eng_sentence_20261210_002"
+    },
+    {
+      "id": "eng_quiz_20261210_023",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nApplicants who miss the deadline must submit a new form.",
+      "choices": [
+        "제 예약이 변경되었는지 확인해 주시겠어요?",
+        "기한을 놓친 신청자는 새 양식을 제출해야 합니다.",
+        "요청이 처리될 때까지 영수증을 보관해 주세요.",
+        "민원 창구는 금요일마다 30분 일찍 닫습니다."
+      ],
+      "answer": 1,
+      "explanation": "기한을 놓친 신청자는 새 양식을 제출해야 합니다.",
+      "relatedItemId": "eng_sentence_20261210_003"
+    },
+    {
+      "id": "eng_quiz_20261210_024",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nPlease attach a copy of your identification to the application.",
+      "choices": [
+        "점검이 완료되는 즉시 알려 드리겠습니다.",
+        "신청서에 신분증 사본을 첨부해 주세요.",
+        "요청이 처리될 때까지 영수증을 보관해 주세요.",
+        "민원 창구는 금요일마다 30분 일찍 닫습니다."
+      ],
+      "answer": 1,
+      "explanation": "신청서에 신분증 사본을 첨부해 주세요.",
+      "relatedItemId": "eng_sentence_20261210_004"
+    },
+    {
+      "id": "eng_quiz_20261210_025",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nWe will notify you as soon as the inspection is complete.",
+      "choices": [
+        "점검이 완료되는 즉시 알려 드리겠습니다.",
+        "신청서에 신분증 사본을 첨부해 주세요.",
+        "직원들은 출입 카드를 분실하면 지체 없이 신고해야 합니다.",
+        "기한을 놓친 신청자는 새 양식을 제출해야 합니다."
+      ],
+      "answer": 0,
+      "explanation": "점검이 완료되는 즉시 알려 드리겠습니다.",
+      "relatedItemId": "eng_sentence_20261210_005"
+    },
+    {
+      "id": "eng_quiz_20261210_026",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nEmployees must report lost access cards without delay.",
+      "choices": [
+        "신청서에 신분증 사본을 첨부해 주세요.",
+        "요청이 처리될 때까지 영수증을 보관해 주세요.",
+        "직원들은 출입 카드를 분실하면 지체 없이 신고해야 합니다.",
+        "점검이 완료되는 즉시 알려 드리겠습니다."
+      ],
+      "answer": 2,
+      "explanation": "직원들은 출입 카드를 분실하면 지체 없이 신고해야 합니다.",
+      "relatedItemId": "eng_sentence_20261210_006"
+    },
+    {
+      "id": "eng_quiz_20261210_027",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nThe elevator is unavailable while the safety test is in progress.",
+      "choices": [
+        "환불금은 영업일 기준 5일 이내에 입금됩니다.",
+        "안전 검사가 진행되는 동안 엘리베이터를 이용할 수 없습니다.",
+        "민원 창구는 금요일마다 30분 일찍 닫습니다.",
+        "제 예약이 변경되었는지 확인해 주시겠어요?"
+      ],
+      "answer": 1,
+      "explanation": "안전 검사가 진행되는 동안 엘리베이터를 이용할 수 없습니다.",
+      "relatedItemId": "eng_sentence_20261210_007"
+    },
+    {
+      "id": "eng_quiz_20261210_028",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nThe refund will be deposited within five business days.",
+      "choices": [
+        "기한을 놓친 신청자는 새 양식을 제출해야 합니다.",
+        "직원들은 출입 카드를 분실하면 지체 없이 신고해야 합니다.",
+        "환불금은 영업일 기준 5일 이내에 입금됩니다.",
+        "이 메시지를 시설 관리자에게 전달해 주시겠어요?"
+      ],
+      "answer": 2,
+      "explanation": "환불금은 영업일 기준 5일 이내에 입금됩니다.",
+      "relatedItemId": "eng_sentence_20261210_008"
+    },
+    {
+      "id": "eng_quiz_20261210_029",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nThe service counter closes thirty minutes earlier on Fridays.",
+      "choices": [
+        "환불금은 영업일 기준 5일 이내에 입금됩니다.",
+        "요청이 처리될 때까지 영수증을 보관해 주세요.",
+        "민원 창구는 금요일마다 30분 일찍 닫습니다.",
+        "신청서에 신분증 사본을 첨부해 주세요."
+      ],
+      "answer": 2,
+      "explanation": "민원 창구는 금요일마다 30분 일찍 닫습니다.",
+      "relatedItemId": "eng_sentence_20261210_009"
+    },
+    {
+      "id": "eng_quiz_20261210_030",
+      "type": "sentence",
+      "prompt": "다음 문장의 우리말 뜻으로 가장 적절한 것은?\nWould you mind forwarding this message to the facilities manager?",
+      "choices": [
+        "직원들은 출입 카드를 분실하면 지체 없이 신고해야 합니다.",
+        "이 메시지를 시설 관리자에게 전달해 주시겠어요?",
+        "안전 검사가 진행되는 동안 엘리베이터를 이용할 수 없습니다.",
+        "신청서에 신분증 사본을 첨부해 주세요."
+      ],
+      "answer": 1,
+      "explanation": "이 메시지를 시설 관리자에게 전달해 주시겠어요?",
+      "relatedItemId": "eng_sentence_20261210_010"
+    }
+  ]
+}
