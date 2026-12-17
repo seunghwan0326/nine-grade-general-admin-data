@@ -1,0 +1,1081 @@
+{
+  "schemaVersion": 1,
+  "packId": "daily_general_admin_2026_12_17",
+  "date": "2026-12-17",
+  "title": "2026-12-17 9급 일반행정 균형 진단 40문제",
+  "description": "국어·영어·한국사·행정법총론·행정학개론 각 8문항",
+  "track": "general_admin_9grade",
+  "personalizationStatus": "daily_balanced_source_grounded_auto",
+  "personalization": {
+    "subjects": [
+      "국어",
+      "영어",
+      "한국사",
+      "행정법총론",
+      "행정학개론"
+    ],
+    "questionsPerSubject": 8
+  },
+  "questions": [
+    {
+      "id": "nga_20261217_001",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "국어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[국어 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 다음 중 능력이나 상황상의 불가능을 나타내는 것은?\n(나) 일이 매우 급하여 잠시도 지체할 수 없는 상황과 가장 가까운 한자성어는?",
+      "choices": [
+        "못 갔다 / 문이 바람에 열렸다",
+        "회의가 끝난 뒤에 다시 검토할 수 있다. / 일촉즉발",
+        "못 갔다 / 일촉즉발",
+        "중요한 부분을 정확히 가려내다 / 일촉즉발"
+      ],
+      "answer": 2,
+      "explanation": "정답 대응은 (가) 못 갔다, (나) 일촉즉발이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260808_002",
+        "nga_20260809_003"
+      ]
+    },
+    {
+      "id": "nga_20261217_002",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "국어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[국어 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 다음 중 한글 맞춤법에 맞게 쓴 문장은?\n(나) 일부 이용자의 만족도가 높았다는 이유로 전체 사업이 성공했다고 단정하는 오류는?",
+      "choices": [
+        "며칠 후에 다시 뵙겠습니다. / 자동화 범위는 업무 특성과 오류의 영향까지 고려해 정해야 한다.",
+        "며칠 후에 다시 뵙겠습니다. / 공공 안내문은 법적 정확성보다 친근함이 중요하다.",
+        "며칠 후에 다시 뵙겠습니다. / 성급한 일반화",
+        "며칠 후에 다시 뵙겠습니다. / 회의가 늦어진 원인은 자료가 도착했기 때문이다."
+      ],
+      "answer": 2,
+      "explanation": "정답 대응은 (가) 며칠 후에 다시 뵙겠습니다., (나) 성급한 일반화이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260810_001",
+        "exp002_010"
+      ]
+    },
+    {
+      "id": "nga_20261217_003",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "국어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[국어 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 다음 글에서 추론할 수 있는 내용으로 가장 적절한 것은?\n\n민원 처리 시간을 줄이기 위해 단순 업무는 자동화할 수 있다. 하지만 예외 사유가 다양하거나 권리 침해 가능성이 큰 사안까지 같은 방식으로 처리하면 오류가 누적될 수 있다. 그러므로 자동화의 범위는 업무의 반복성뿐 아니라 판단의 재량성과 오류의 파급 효과를 함께 고려해 정해야 한다.\n(나) 자료가 많다고 판단이 자동으로 정확해지는 것은 아니다. 편향된 자료가 많으면 잘못된 결론이 강화될 수 있다. 요약은?",
+      "choices": [
+        "미리내 / 자료의 대표성과 품질이 중요하다.",
+        "자동화 범위는 업무 특성과 오류의 영향까지 고려해 정해야 한다. / 자료의 대표성과 품질이 중요하다.",
+        "자동화 범위는 업무 특성과 오류의 영향까지 고려해 정해야 한다. / 속도는 항상 낮춰야 한다.",
+        "못 갔다 / 자료의 대표성과 품질이 중요하다."
+      ],
+      "answer": 1,
+      "explanation": "정답 대응은 (가) 자동화 범위는 업무 특성과 오류의 영향까지 고려해 정해야 한다., (나) 자료의 대표성과 품질이 중요하다.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260811_007",
+        "starter_ko_011"
+      ]
+    },
+    {
+      "id": "nga_20261217_004",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "국어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[국어 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 앞 문장의 내용을 인정하면서도 뒤에서 반대되는 내용을 제시할 때 가장 적절한 접속 표현은?\n(나) 다음 중 한글 맞춤법에 맞는 문장은?",
+      "choices": [
+        "그러나 / 자동화 범위는 업무 특성과 오류 위험을 함께 고려해야 한다.",
+        "그러나 / 며칠 후에 다시 뵙겠습니다.",
+        "그러나 / 웬일인지 그는 며칠째 연락이 없다.",
+        "그러나 / 공공 안내문은 법적 정확성보다 친근함이 중요하다."
+      ],
+      "answer": 2,
+      "explanation": "정답 대응은 (가) 그러나, (나) 웬일인지 그는 며칠째 연락이 없다.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260809_007",
+        "nga_20260811_001"
+      ]
+    },
+    {
+      "id": "nga_20261217_005",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "국어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[국어 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 다음 글의 중심 생각으로 가장 적절한 것은?\n\n공공정책은 좋은 의도만으로 평가할 수 없다. 정책이 실제로 누구에게 어떤 효과를 냈는지, 예상하지 못한 부작용은 없었는지까지 확인해야 한다.\n(나) 다음 중 바른 표기는?\n(다) '정책의 실효성을 높이다'에서 '실효성'의 뜻은?",
+      "choices": [
+        "정책 평가는 실제 성과와 부작용을 함께 살펴야 한다. / 되레 / 실제로 효과가 있는 성질",
+        "정책 평가는 실제 성과와 부작용을 함께 살펴야 한다. / 되레 / 성급한 일반화",
+        "정책 평가는 실제 성과와 부작용을 함께 살펴야 한다. / 이 사업은 주민 편의를 높이는 데 목적이 있다. / 실제로 효과가 있는 성질",
+        "정책 평가는 실제 성과와 부작용을 함께 살펴야 한다. / 명확한 표현은 정보 전달을 돕는다. / 실제로 효과가 있는 성질"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 정책 평가는 실제 성과와 부작용을 함께 살펴야 한다., (나) 되레, (다) 실제로 효과가 있는 성질이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga-2026-08-03-001",
+        "exp002_002",
+        "exp002_005"
+      ]
+    },
+    {
+      "id": "nga_20261217_006",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "국어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[국어 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) [복구형 5] 사물이 사람처럼 웃고 속삭인다고 표현할 때 주로 사용된 표현법은?\n(나) 다음 글에서 추론할 수 있는 내용은?\n반복적이고 기준이 명확한 업무는 자동화하기 쉽다. 반면 예외가 많고 권리 침해 위험이 큰 업무는 사람의 판단과 이의제기 절차가 중요하다.\n(다) 다음 주장에 대한 비판으로 가장 적절한 것은?\n\n'온라인 민원 신청이 도입된 뒤 처리 건수가 증가했다. 따라서 온라인 신청이 모든 민원의 처리 품질도 향상시켰다.'",
+      "choices": [
+        "의인법 / 보아 넘기다 / 처리 건수 증가만으로 처리 품질 향상까지 단정할 수 없다.",
+        "의인법 / 자동화 범위는 업무 특성과 오류 위험을 함께 고려해야 한다. / 정책 전후 비교와 다른 요인 통제",
+        "의인법 / 자동화 범위는 업무 특성과 오류 위험을 함께 고려해야 한다. / 되레",
+        "의인법 / 자동화 범위는 업무 특성과 오류 위험을 함께 고려해야 한다. / 처리 건수 증가만으로 처리 품질 향상까지 단정할 수 없다."
+      ],
+      "answer": 3,
+      "explanation": "정답 대응은 (가) 의인법, (나) 자동화 범위는 업무 특성과 오류 위험을 함께 고려해야 한다., (다) 처리 건수 증가만으로 처리 품질 향상까지 단정할 수 없다.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260812_005",
+        "nga_20260813_006",
+        "hw9_20260801_017"
+      ]
+    },
+    {
+      "id": "nga_20261217_007",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "국어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[국어 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 다음 글에서 추론할 수 있는 내용으로 가장 적절한 것은?\n\n정책을 평가할 때 평균값만 보면 특정 집단이 겪는 불편이 가려질 수 있다. 전체 만족도가 높더라도 연령이나 지역에 따라 서비스 접근성이 크게 다르다면, 정책 효과가 고르게 나타났다고 보기 어렵다.\n(나) 공공도서관은 자료 제공을 넘어 주민의 학습과 문화 활동을 지원한다. 일치하는 것은?\n(다) 보고서의 '개선안'에 가장 적절한 내용은?",
+      "choices": [
+        "정책 평가는 전체 평균과 집단별 차이를 함께 살펴야 한다. / 문화 활동도 지원한다 / 문제 원인과 실행 가능한 조치",
+        "되레 / 문화 활동도 지원한다 / 문제 원인과 실행 가능한 조치",
+        "낭중지추 / 문화 활동도 지원한다 / 문제 원인과 실행 가능한 조치",
+        "이 사업은 주민 편의를 높이는 데 목적이 있다. / 사례가 하나뿐이고 다른 요인을 통제하지 않았다. / 문제 원인과 실행 가능한 조치"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 정책 평가는 전체 평균과 집단별 차이를 함께 살펴야 한다., (나) 문화 활동도 지원한다, (다) 문제 원인과 실행 가능한 조치이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "ga-2026-08-02-kor-001",
+        "nga_20260804_kor_004",
+        "exp002_004"
+      ]
+    },
+    {
+      "id": "nga_20261217_008",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "국어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[국어 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 다음 글의 중심 생각으로 가장 적절한 것은?\n\n공공정책은 좋은 의도만으로 평가할 수 없다. 정책이 실제로 누구에게 어떤 효과를 냈는지, 예상하지 못한 부작용은 없었는지까지 확인해야 한다.\n(나) 앞 문장의 내용을 인정하면서도 뒤에서 반대되는 내용을 제시할 때 가장 적절한 접속 표현은?\n(다) 일부 이용자의 만족도가 높았다는 이유로 전체 사업이 성공했다고 단정하는 오류는?",
+      "choices": [
+        "정책 평가는 실제 성과와 부작용을 함께 살펴야 한다. / 그러나 / 성급한 일반화",
+        "정책 평가는 실제 성과와 부작용을 함께 살펴야 한다. / 이 사업은 주민 편의를 높이는 데 목적이 있다. / 성급한 일반화",
+        "정책 평가는 실제 성과와 부작용을 함께 살펴야 한다. / 비록 예산은 줄었지만 핵심 사업은 유지되었다. / 회의는 세 시부터 시작한다.",
+        "부사어 / 그러나 / 성급한 일반화"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 정책 평가는 실제 성과와 부작용을 함께 살펴야 한다., (나) 그러나, (다) 성급한 일반화이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga-2026-08-03-001",
+        "nga_20260809_007",
+        "exp002_010"
+      ]
+    },
+    {
+      "id": "nga_20261217_009",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "영어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[영어 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) Read the following exchange and answer the question.\n\nTo: Ms. Rivera\nI received your application, but the signed consent form was not attached.\nPlease send the form by 3 p.m. today so that we can keep your interview schedule.\nLet me know if you need a blank copy.\n\nWhat is Ms. Rivera asked to do?\n(나) 다음 문장의 빈칸에 가장 적절한 단어는? 'The new guideline is intended to ______ the application process by removing unnecessary steps.'",
+      "choices": [
+        "Send a signed form by 3 p.m. / Suspend the lost card",
+        "whose / simplify",
+        "Send a signed form by 3 p.m. / simplify",
+        "Send a signed form by 3 p.m. / streamline"
+      ],
+      "answer": 2,
+      "explanation": "정답 대응은 (가) Send a signed form by 3 p.m., (나) simplify이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260811_012",
+        "ga-2026-08-01-eng-004"
+      ]
+    },
+    {
+      "id": "nga_20261217_010",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "영어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[영어 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) Customer: My package arrived while I was away.\nAgent: It is being held at the neighborhood pickup point.\nCustomer: What should I bring?\nAgent: Bring the pickup code and identification.\n\nWhat does the customer need?\n(나) Claim: Reminder messages reduced missed appointments. Which evidence best supports it?",
+      "choices": [
+        "The plan aims to reduce costs, improve access, and enhance service quality. / The missed-appointment rate fell from 15% to 6%.",
+        "The pickup code and identification / Leave confidential pages beside the printer",
+        "Complete a lost-property form / The missed-appointment rate fell from 15% to 6%.",
+        "The pickup code and identification / The missed-appointment rate fell from 15% to 6%."
+      ],
+      "answer": 3,
+      "explanation": "정답 대응은 (가) The pickup code and identification, (나) The missed-appointment rate fell from 15% to 6%.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260814_014",
+        "starter_en_024"
+      ]
+    },
+    {
+      "id": "nga_20261217_011",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "영어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[영어 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) Remote meetings save travel time but require clear agendas and active checks for understanding. Best summary?\n(나) Claim: Reminder messages reduced missed appointments. Which evidence best supports it?",
+      "choices": [
+        "Online meetings need deliberate communication. / The missed-appointment rate fell from 15% to 6%.",
+        "The weather is good. / The missed-appointment rate fell from 15% to 6%.",
+        "Suspend the lost card / The missed-appointment rate fell from 15% to 6%.",
+        "on / The missed-appointment rate fell from 15% to 6%."
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) Online meetings need deliberate communication., (나) The missed-appointment rate fell from 15% to 6%.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "starter_en_015",
+        "starter_en_024"
+      ]
+    },
+    {
+      "id": "nga_20261217_012",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "영어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[영어 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 다음 이메일의 목적으로 가장 적절한 것은?\nSubject: Change of Meeting Room\nThe project meeting will be held in Room 402 instead of Room 305.\nThe starting time remains 2:00 p.m.\nPlease bring the revised schedule.\n(나) The new rule will take effect next month. What does 'take effect' mean?",
+      "choices": [
+        "The weather is good. / become valid",
+        "회의 장소 변경을 알리려고 / 공사 기간에도 정문은 계속 개방된다.",
+        "회의 장소 변경을 알리려고 / had read",
+        "회의 장소 변경을 알리려고 / become valid"
+      ],
+      "answer": 3,
+      "explanation": "정답 대응은 (가) 회의 장소 변경을 알리려고, (나) become valid이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "ga-2026-08-01-eng-002",
+        "exp002_013"
+      ]
+    },
+    {
+      "id": "nga_20261217_013",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "영어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[영어 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) The clerk gave a clear ______ of the application process.\n(나) Choose the word closest in meaning to 'rapid'.\n(다) The new evidence was sufficient to ___ the witness’s statement.",
+      "choices": [
+        "by / quick / Only after the data were verified did the committee release the report.",
+        "explanation / quick / A photo ID and a reservation number",
+        "explanation / quick / corroborate",
+        "were / quick / corroborate"
+      ],
+      "answer": 2,
+      "explanation": "정답 대응은 (가) explanation, (나) quick, (다) corroborate이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260804_eng_011",
+        "nga_20260804_eng_015",
+        "nga_20260813_010"
+      ]
+    },
+    {
+      "id": "nga_20261217_014",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "영어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[영어 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) Read the notice and choose the correct answer.\n\nCITY SERVICE CENTER\nPlease bring a photo ID and your reservation number.\nWalk-in visitors may wait longer than scheduled visitors.\n\nWhat must a scheduled visitor bring?\n(나) Read the following exchange and answer the question.\n\nCaller: I'm calling about my permit consultation on Wednesday morning.\nStaff: Would you like to reschedule it?\nCaller: Yes. Is Thursday afternoon available?\nStaff: I can book you for 2:30 p.m. on Thursday.\n\nWhy did the caller phone the office?\n(다) Please submit the form ______ Friday.",
+      "choices": [
+        "A photo ID and a reservation number / To request a refund / by",
+        "Clearer instructions may reduce mistakes. / The team leader / by",
+        "corroborate / To request a refund / by",
+        "Thursday at 2 p.m. / To request a refund / by"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) A photo ID and a reservation number, (나) To request a refund, (다) by이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260810_011",
+        "nga_20260811_010",
+        "exp002_016"
+      ]
+    },
+    {
+      "id": "nga_20261217_015",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "영어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[영어 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 다음 글의 요지로 가장 적절한 것은? 'A policy may appear effective when judged only by its immediate results. However, its long-term costs and unintended effects can change that evaluation. Sound judgment therefore requires both short-term evidence and continuous review.'\n(나) After instructions were rewritten in plain language, error rates fell. What can be inferred?\n(다) Choose the sentence with correct parallel structure.",
+      "choices": [
+        "의도하지 않은 효과는 항상 긍정적이다. / Having submitted / The plan aims to reduce costs, improve access, and enhance service quality.",
+        "의도하지 않은 효과는 항상 긍정적이다. / participating / change",
+        "의도하지 않은 효과는 항상 긍정적이다. / Clearer instructions may reduce mistakes. / The plan aims to reduce costs, improve access, and enhance service quality.",
+        "의도하지 않은 효과는 항상 긍정적이다. / simplify / The plan aims to reduce costs, improve access, and enhance service quality."
+      ],
+      "answer": 2,
+      "explanation": "정답 대응은 (가) 의도하지 않은 효과는 항상 긍정적이다., (나) Clearer instructions may reduce mistakes., (다) The plan aims to reduce costs, improve access, and enhance service quality.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "ga-2026-08-01-eng-005",
+        "exp002_015",
+        "starter_en_023"
+      ]
+    },
+    {
+      "id": "nga_20261217_016",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "영어",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[영어 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) PARKING NOTICE\nThe underground lot will be closed on Monday for electrical maintenance.\nPermit holders may use the north lot at no extra charge.\nNormal access will resume Tuesday morning.\n\nWhere may permit holders park on Monday?\n(나) A public website should be simple enough for first-time users. What is the main idea?\n(다) Choose the clearest notice.",
+      "choices": [
+        "In the north lot / Usability matters for public websites. / Do it soon.",
+        "In the north lot / conduct / Do it soon.",
+        "In the north lot / Usability matters for public websites. / assign",
+        "In the north lot / Usability matters for public websites. / to improve"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) In the north lot, (나) Usability matters for public websites., (다) Do it soon.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260814_011",
+        "exp002_011",
+        "exp002_020"
+      ]
+    },
+    {
+      "id": "nga_20261217_017",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "한국사",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[한국사 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 갑신정변이 일어난 연도는?\n(나) 광복이 이루어진 해는?",
+      "choices": [
+        "1884년 / 농사직설",
+        "을파소의 건의로 진대법을 실시하였다. / 1945년",
+        "1884년 / 1919년",
+        "1884년 / 1945년"
+      ],
+      "answer": 3,
+      "explanation": "정답 대응은 (가) 1884년, (나) 1945년이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260809_020",
+        "nga_20260813_022"
+      ]
+    },
+    {
+      "id": "nga_20261217_018",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "한국사",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[한국사 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 3·1 운동 이후 일제가 표방한 통치 방식은?\n(나) [복구형 3] 광복이 이루어진 해는?",
+      "choices": [
+        "문화 통치 / 전라도 각지에 집강소를 설치해 폐정 개혁을 추진하였다.",
+        "문화 통치 / 12목을 설치하고 지방관을 파견하였다.",
+        "문화 통치 / 1945년",
+        "쌀·포·동전 등 / 1945년"
+      ],
+      "answer": 2,
+      "explanation": "정답 대응은 (가) 문화 통치, (나) 1945년이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260809_021",
+        "nga_20260812_019"
+      ]
+    },
+    {
+      "id": "nga_20261217_019",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "한국사",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[한국사 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 동학농민운동과 직접 관련된 요구는?\n(나) 흥선대원군의 정책으로 가장 적절한 것은?",
+      "choices": [
+        "폐정개혁 / 전국의 서원을 대폭 정리하였다.",
+        "폐정개혁 / 세종",
+        "붕당 간 균형을 도모했다. / 전국의 서원을 대폭 정리하였다.",
+        "폐정개혁 / 1945년"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 폐정개혁, (나) 전국의 서원을 대폭 정리하였다.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260808_022",
+        "nga_20260810_021"
+      ]
+    },
+    {
+      "id": "nga_20261217_020",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "한국사",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[한국사 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 전주 화약 이후 동학 농민군의 활동으로 가장 적절한 것은?\n(나) [복구형 5] 6·25 전쟁이 발발한 해는?",
+      "choices": [
+        "전라도 각지에 집강소를 설치해 폐정 개혁을 추진하였다. / 촌락별 인구·토지·가축과 유실수",
+        "전라도 각지에 집강소를 설치해 폐정 개혁을 추진하였다. / 1950년",
+        "12목을 설치하고 지방관을 파견하였다. / 1950년",
+        "1945년 / 1950년"
+      ],
+      "answer": 1,
+      "explanation": "정답 대응은 (가) 전라도 각지에 집강소를 설치해 폐정 개혁을 추진하였다., (나) 1950년이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260811_023",
+        "nga_20260812_021"
+      ]
+    },
+    {
+      "id": "nga_20261217_021",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "한국사",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[한국사 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 경국대전의 완성·반포와 관련된 왕은?\n(나) 조선 후기 대동법 시행으로 공납은 원칙적으로 무엇으로 납부하게 되었는가?\n(다) 6·25 전쟁이 발발한 해는?",
+      "choices": [
+        "1894년 / 쌀·포·동전 등 / 1919년",
+        "폐정개혁 / 쌀·포·동전 등 / 12목을 설치하고 지방관을 파견하였다.",
+        "성종 / 쌀·포·동전 등 / 수원 화성을 건설하였다.",
+        "성종 / 쌀·포·동전 등 / 1950년"
+      ],
+      "answer": 3,
+      "explanation": "정답 대응은 (가) 성종, (나) 쌀·포·동전 등, (다) 1950년이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260808_019",
+        "nga_20260809_023",
+        "nga_20260813_024"
+      ]
+    },
+    {
+      "id": "nga_20261217_022",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "한국사",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[한국사 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 강화도조약 체결 연도는?\n(나) 고구려 고국천왕 때의 사실로 옳은 것은?\n(다) 훈민정음 창제를 주도한 조선의 왕은?",
+      "choices": [
+        "1876 / 을파소의 건의로 진대법을 실시하였다. / 세종",
+        "7세기 후반 / 1919년 / 세종",
+        "1876 / 붕당 간 균형을 도모했다. / 1894년",
+        "1876 / 대구에서 서상돈 등이 국채를 갚기 위한 모금 운동을 제안하였다. / 대구에서 서상돈 등이 국채를 갚기 위한 모금 운동을 제안하였다."
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 1876, (나) 을파소의 건의로 진대법을 실시하였다., (다) 세종이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260808_021",
+        "nga_20260811_018",
+        "nga_20260813_018"
+      ]
+    },
+    {
+      "id": "nga_20261217_023",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "한국사",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[한국사 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 조선 정조의 정책으로 옳지 않은 것은?\n(나) 대한민국 임시정부가 1941년에 발표한 대한민국 건국강령의 기초가 된 사상은?\n(다) [복구형 8] 갑오개혁이 시작된 해는?",
+      "choices": [
+        "수원 화성을 건설하였다. / 조소앙의 삼균주의 / 1950년",
+        "전라도 각지에 집강소를 설치해 폐정 개혁을 추진하였다. / 조소앙의 삼균주의 / 3·15 부정선거",
+        "세형 동검－굴식 돌방무덤 / 문화 통치 / 1894년",
+        "수원 화성을 건설하였다. / 조소앙의 삼균주의 / 1894년"
+      ],
+      "answer": 3,
+      "explanation": "정답 대응은 (가) 수원 화성을 건설하였다., (나) 조소앙의 삼균주의, (다) 1894년이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260810_020",
+        "nga_20260811_024",
+        "nga_20260812_024"
+      ]
+    },
+    {
+      "id": "nga_20261217_024",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "한국사",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[한국사 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 우리나라 청동기 시대의 대표적인 유물과 무덤을 바르게 짝지은 것은?\n(나) [복구형 2] 대한민국 임시정부가 처음 수립된 도시는?\n(다) [복구형 6] 고려를 건국한 인물은?",
+      "choices": [
+        "문화 통치 / 제헌 헌법 공포 / 왕건",
+        "세형 동검－굴식 돌방무덤 / 상하이 / 세종",
+        "수원 화성을 건설하였다. / 상하이 / 집현전을 중심으로 학문을 진흥하고 4군 6진을 개척하였다.",
+        "세형 동검－굴식 돌방무덤 / 상하이 / 왕건"
+      ],
+      "answer": 3,
+      "explanation": "정답 대응은 (가) 세형 동검－굴식 돌방무덤, (나) 상하이, (다) 왕건이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260811_017",
+        "nga_20260812_018",
+        "nga_20260812_022"
+      ]
+    },
+    {
+      "id": "nga_20261217_025",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정법총론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[행정법총론 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 행정청이 처분의 이유를 제시하도록 하는 주된 취지로 가장 적절한 것은?\n(나) 행정행위가 취소되기 전까지 유효한 것으로 통용되는 힘은?",
+      "choices": [
+        "법률상 보호되는 이익의 침해 여부 / 공정력",
+        "위법한 행정처분의 효력 제거 / 공정력",
+        "처분의 집행력을 자동으로 강화하기 위해 / 공정력",
+        "처분의 집행력을 자동으로 강화하기 위해 / 처분의 근거와 이유를 제시해야 한다."
+      ],
+      "answer": 2,
+      "explanation": "정답 대응은 (가) 처분의 집행력을 자동으로 강화하기 위해, (나) 공정력이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "ga-2026-08-01-law-003",
+        "starter_law_012"
+      ]
+    },
+    {
+      "id": "nga_20261217_026",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정법총론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[행정법총론 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 장래 발생이 불확실한 사실에 행정행위의 효력을 의존시키는 부관은?\n(나) 취소소송의 주된 기능은?",
+      "choices": [
+        "조건 / 위법한 행정처분의 효력 제거",
+        "비례원칙 / 위법한 행정처분의 효력 제거",
+        "조건 / 영조물 책임",
+        "조건 / 의무 이행을 확보하는 간접적 강제수단"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 조건, (나) 위법한 행정처분의 효력 제거이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga-2026-08-03-020",
+        "nga-2026-08-03-023"
+      ]
+    },
+    {
+      "id": "nga_20261217_027",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정법총론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[행정법총론 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 법률유보의 원칙에 대한 설명으로 가장 적절한 것은?\n(나) 취소소송의 피고는 원칙적으로 누구인가?",
+      "choices": [
+        "국민의 권리 제한이나 의무 부과에는 법률상 근거가 요구된다. / 청문",
+        "국민의 권리 제한이나 의무 부과에는 법률상 근거가 요구된다. / 처분 등을 한 행정청",
+        "하자는 원칙적으로 승계되지 않는다. / 처분 등을 한 행정청",
+        "국민의 권리 제한이나 의무 부과에는 법률상 근거가 요구된다. / 피해자의 국적이 반드시 대한민국일 것"
+      ],
+      "answer": 1,
+      "explanation": "정답 대응은 (가) 국민의 권리 제한이나 의무 부과에는 법률상 근거가 요구된다., (나) 처분 등을 한 행정청이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga-2026-08-03-019",
+        "exp002_029"
+      ]
+    },
+    {
+      "id": "nga_20261217_028",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정법총론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[행정법총론 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 취소소송에서 원고적격 판단의 핵심은 무엇인가?\n(나) 행정지도에 관한 설명으로 적절한 것은?",
+      "choices": [
+        "법률상 보호되는 이익의 침해 여부 / 위법·부당한 처분의 취소는 원칙적으로 소급하고, 적법한 처분의 철회는 장래를 향해 효력을 잃게 한다.",
+        "법률상 보호되는 이익의 침해 여부 / 공공복리에 중대한 영향을 미칠 우려가 있어도 반드시 집행정지해야 한다.",
+        "형사 유죄판결 확정 / 상대방의 임의적 협력을 구하는 비권력적 작용",
+        "법률상 보호되는 이익의 침해 여부 / 상대방의 임의적 협력을 구하는 비권력적 작용"
+      ],
+      "answer": 3,
+      "explanation": "정답 대응은 (가) 법률상 보호되는 이익의 침해 여부, (나) 상대방의 임의적 협력을 구하는 비권력적 작용이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260809_030",
+        "starter_law_018"
+      ]
+    },
+    {
+      "id": "nga_20261217_029",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정법총론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[행정법총론 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 행정기본법상 비례의 원칙에 포함되는 내용으로 옳지 않은 것은?\n(나) 행정절차법상 처분의 근거와 이유를 제시하지 않아도 되는 예외에 해당하는 것은?\n(다) 정보공개에서 비공개가 가능한 경우로 가장 적절한 것은?",
+      "choices": [
+        "행정편의를 위해 가장 강한 수단을 우선 선택할 것 / 신청 내용을 모두 그대로 인정하는 처분 / 개인정보 침해 우려가 큰 정보",
+        "위임명령 / 신뢰보호원칙 / 개인정보 침해 우려가 큰 정보",
+        "행정편의를 위해 가장 강한 수단을 우선 선택할 것 / 신청 내용을 모두 그대로 인정하는 처분 / 법률로 정하는 바에 따라 가능하지만 재량이 있는 처분에는 허용되지 않는다.",
+        "행정편의를 위해 가장 강한 수단을 우선 선택할 것 / 회복하기 어려운 손해를 예방할 긴급한 필요가 있고 공공복리에 중대한 영향을 미칠 우려가 없는 등 요건을 갖추어야 한다. / 개인정보 침해 우려가 큰 정보"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 행정편의를 위해 가장 강한 수단을 우선 선택할 것, (나) 신청 내용을 모두 그대로 인정하는 처분, (다) 개인정보 침해 우려가 큰 정보이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260810_025",
+        "nga_20260810_029",
+        "exp002_028"
+      ]
+    },
+    {
+      "id": "nga_20261217_030",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정법총론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[행정법총론 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 국가배상법상 공무원의 직무상 불법행위로 국가가 배상책임을 지기 위한 요건과 가장 거리가 먼 것은?\n(나) 법규명령에 대한 설명으로 가장 적절한 것은?\n(다) 정보공개법상 공공기관은 원칙적으로 정보공개 청구를 받은 날부터 몇 일 이내 공개 여부를 결정해야 하는가?",
+      "choices": [
+        "피해자의 국적이 반드시 대한민국일 것 / 국민의 알 권리와 행정 투명성 보장 / 10일",
+        "피해자의 국적이 반드시 대한민국일 것 / 대외적 구속력을 가질 수 있다. / 10일",
+        "피해자의 국적이 반드시 대한민국일 것 / 10일의 범위 / 10일",
+        "피해자의 국적이 반드시 대한민국일 것 / 절차적 권리 보장 / 10일"
+      ],
+      "answer": 1,
+      "explanation": "정답 대응은 (가) 피해자의 국적이 반드시 대한민국일 것, (나) 대외적 구속력을 가질 수 있다., (다) 10일이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260809_029",
+        "nga_20260809_031",
+        "nga_20260813_029"
+      ]
+    },
+    {
+      "id": "nga_20261217_031",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정법총론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[행정법총론 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 적법하게 성립한 행정행위의 효력을 장래를 향해 소멸시키는 행정청의 행위를 무엇이라 하는가?\n(나) 행정심판을 거치지 않고 취소소송을 제기하는 일반적인 경우의 제소기간으로 옳은 것은?\n(다) 행정대집행의 대상이 되는 의무로 가장 적절한 것은?",
+      "choices": [
+        "철회 / 처분이 있음을 안 날부터 90일, 처분이 있은 날부터 1년 / 대체적 작위의무",
+        "행정편의를 위해 가장 강한 수단을 우선 선택할 것 / 처분이 있음을 안 날부터 90일, 처분이 있은 날부터 1년 / 10일",
+        "철회 / 처분이 있음을 안 날부터 90일, 처분이 있은 날부터 1년 / 처분의 근거와 이유를 제시해야 한다.",
+        "철회 / 처분이 있음을 안 날부터 90일, 처분이 있은 날부터 1년 / 위법한 행정처분의 효력 제거"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 철회, (나) 처분이 있음을 안 날부터 90일, 처분이 있은 날부터 1년, (다) 대체적 작위의무이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "ga-2026-08-02-law-004",
+        "nga_20260810_030",
+        "hw9_20260801_015"
+      ]
+    },
+    {
+      "id": "nga_20261217_032",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정법총론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[행정법총론 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 행정기본법상 비례의 원칙에 포함되는 내용으로 옳지 않은 것은?\n(나) [복구형 2] 정보공개법상 공공기관은 원칙적으로 정보공개 청구를 받은 날부터 몇 일 이내 공개 여부를 결정해야 하는가?\n(다) 행정지도에 관한 설명으로 적절한 것은?",
+      "choices": [
+        "행정편의를 위해 가장 강한 수단을 우선 선택할 것 / 10일 / 상대방의 이해와 불복 가능성을 높인다.",
+        "행정편의를 위해 가장 강한 수단을 우선 선택할 것 / 취소 / 위법한 처분의 취소 또는 변경",
+        "행정편의를 위해 가장 강한 수단을 우선 선택할 것 / 10일 / 상대방의 임의적 협력을 구하는 비권력적 작용",
+        "목적과 수단의 적정한 균형 / 직접강제 / 상대방의 임의적 협력을 구하는 비권력적 작용"
+      ],
+      "answer": 2,
+      "explanation": "정답 대응은 (가) 행정편의를 위해 가장 강한 수단을 우선 선택할 것, (나) 10일, (다) 상대방의 임의적 협력을 구하는 비권력적 작용이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260810_025",
+        "nga_20260812_026",
+        "starter_law_018"
+      ]
+    },
+    {
+      "id": "nga_20261217_033",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정학개론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[행정학개론 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 정책 목표가 실제로 달성되었는지를 판단하는 기준은?\n(나) 예산총계주의의 설명으로 옳은 것은?",
+      "choices": [
+        "효과성 / 세입과 세출을 상계하지 않고 각각 예산에 계상한다.",
+        "기능별 전문성을 높이기 쉽다. / 세입과 세출을 상계하지 않고 각각 예산에 계상한다.",
+        "효과성 / 서로 중첩되는 여러 의사결정 중심이 자율적으로 협력·경쟁하며 문제를 해결한다.",
+        "효과성 / 문서주의"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 효과성, (나) 세입과 세출을 상계하지 않고 각각 예산에 계상한다.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga-2026-08-03-027",
+        "nga_20260809_035"
+      ]
+    },
+    {
+      "id": "nga_20261217_034",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정학개론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[행정학개론 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 베버 관료제의 특징으로 보기 어려운 것은?\n(나) 예산을 정책·사업 중심으로 편성하고 성과와 연결하려는 접근은?",
+      "choices": [
+        "전문성 / 사회 집단의 구성이 관료제에 반영되어 다양한 요구에 대한 대응성이 높아지는 것",
+        "전문성 / 기존 정책에서 소폭 조정하며 대안을 비교",
+        "전문성 / 성과주의 예산",
+        "전문성 / 부처별 지출한도를 먼저 정하고 그 범위에서 부처의 자율적 편성을 확대한다."
+      ],
+      "answer": 2,
+      "explanation": "정답 대응은 (가) 전문성, (나) 성과주의 예산이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260804_adm_031",
+        "nga_20260813_036"
+      ]
+    },
+    {
+      "id": "nga_20261217_035",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정학개론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[행정학개론 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 계획예산제도(PPBS)에 대한 설명으로 가장 적절한 것은?\n(나) 관리자의 통솔범위가 넓다는 의미는?",
+      "choices": [
+        "장기 계획과 사업 구조, 대안 분석을 예산 결정과 연계한다. / 한 관리자가 직접 감독하는 부하 수가 많다.",
+        "서로 중첩되는 여러 의사결정 중심이 자율적으로 협력·경쟁하며 문제를 해결한다. / 한 관리자가 직접 감독하는 부하 수가 많다.",
+        "지역 수요를 정책에 반영할 가능성 증가 / 한 관리자가 직접 감독하는 부하 수가 많다.",
+        "장기 계획과 사업 구조, 대안 분석을 예산 결정과 연계한다. / 세입과 세출을 상계하지 않고 각각 예산에 계상한다."
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 장기 계획과 사업 구조, 대안 분석을 예산 결정과 연계한다., (나) 한 관리자가 직접 감독하는 부하 수가 많다.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260810_039",
+        "starter_adm_013"
+      ]
+    },
+    {
+      "id": "nga_20261217_036",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정학개론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "중",
+      "question": "[행정학개론 복합 진단] 다음 2개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 맥그리거의 Y이론에 부합하는 인간관은?\n(나) 번스와 스토커(Burns & Stalker)가 제시한 유기적 조직구조가 상대적으로 적합한 환경은?",
+      "choices": [
+        "조직 구성원은 책임을 언제나 회피한다. / 변화가 크고 불확실한 환경",
+        "주민 참여 배제 / 변화가 크고 불확실한 환경",
+        "목표 관련성과 측정 가능성을 함께 고려 / 변화가 크고 불확실한 환경",
+        "정책결정에서 이해관계자의 타협을 배제한다. / 변화가 크고 불확실한 환경"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 조직 구성원은 책임을 언제나 회피한다., (나) 변화가 크고 불확실한 환경이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 100,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260810_034",
+        "nga_20260810_036"
+      ]
+    },
+    {
+      "id": "nga_20261217_037",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정학개론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[행정학개론 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 모든 수입과 지출을 예산에 빠짐없이 계상해야 한다는 원칙은?\n(나) 정책평가에서 내적 타당성을 가장 직접적으로 위협하는 것은?\n(다) 직업공무원제의 장점은?",
+      "choices": [
+        "완전성의 원칙 / 정책 대상자의 수가 많은 경우 / 의사결정 권한이 상층부에 집중",
+        "완전성의 원칙 / 정책 대상자의 수가 많은 경우 / 정책평가",
+        "완전성의 원칙 / 정책 대상자의 수가 많은 경우 / 공직의 전문성과 계속성 향상",
+        "주민 참여 배제 / 정책 대상자의 수가 많은 경우 / 공직의 전문성과 계속성 향상"
+      ],
+      "answer": 2,
+      "explanation": "정답 대응은 (가) 완전성의 원칙, (나) 정책 대상자의 수가 많은 경우, (다) 공직의 전문성과 계속성 향상이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260804_adm_033",
+        "ga-2026-08-01-adm-002",
+        "starter_adm_016"
+      ]
+    },
+    {
+      "id": "nga_20261217_038",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정학개론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[행정학개론 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 번스와 스토커(Burns & Stalker)가 제시한 유기적 조직구조가 상대적으로 적합한 환경은?\n(나) 정책평가에서 내적 타당성을 가장 직접적으로 위협하는 것은?\n(다) 관리자의 통솔범위가 넓다는 의미는?",
+      "choices": [
+        "변화가 크고 불확실한 환경 / 정책 대상자의 수가 많은 경우 / 한 관리자가 직접 감독하는 부하 수가 많다.",
+        "변화가 크고 불확실한 환경 / 정책 대상자의 수가 많은 경우 / 목표 관련성과 측정 가능성을 함께 고려",
+        "변화가 크고 불확실한 환경 / 기능별 구조와 사업별 구조를 결합해 이중 권한관계가 나타날 수 있다. / 한 관리자가 직접 감독하는 부하 수가 많다.",
+        "기존 정책에서 소폭 조정된 대안을 중심으로 선택한다. / 정책 대상자의 수가 많은 경우 / 주민 참여 배제"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 변화가 크고 불확실한 환경, (나) 정책 대상자의 수가 많은 경우, (다) 한 관리자가 직접 감독하는 부하 수가 많다.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga_20260810_036",
+        "ga-2026-08-01-adm-002",
+        "starter_adm_013"
+      ]
+    },
+    {
+      "id": "nga_20261217_039",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정학개론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[행정학개론 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 정책 목표가 실제로 달성되었는지를 판단하는 기준은?\n(나) 허즈버그의 2요인이론에서 성취감과 책임감은?\n(다) 맥그리거의 Y이론에 부합하는 인간관은?",
+      "choices": [
+        "지출 항목별 통제에 유리 / 동기요인 / 공직의 전문성과 계속성 향상",
+        "효과성 / 동기요인 / 조직 구성원은 책임을 언제나 회피한다.",
+        "효과성 / 동기요인 / 기존 정책에서 소폭 조정하며 대안을 비교",
+        "효과성 / 전문성 / 지역 특성에 맞는 행정 대응"
+      ],
+      "answer": 1,
+      "explanation": "정답 대응은 (가) 효과성, (나) 동기요인, (다) 조직 구성원은 책임을 언제나 회피한다.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga-2026-08-03-027",
+        "nga-2026-08-03-030",
+        "nga_20260810_034"
+      ]
+    },
+    {
+      "id": "nga_20261217_040",
+      "examType": "9급 일반행정",
+      "stage": "balanced_daily",
+      "subject": "행정학개론",
+      "domain": "복합 진단",
+      "subdomain": "원천 검증형",
+      "difficulty": "상",
+      "question": "[행정학개론 복합 진단] 다음 3개 물음의 답을 (가)부터 순서대로 바르게 짝지은 것은?\n\n(가) 점증모형에 대한 설명으로 가장 적절한 것은?\n(나) 외부 행정통제에 해당하는 것은?\n(다) 공공선택론의 관점으로 적절한 것은?",
+      "choices": [
+        "기존 정책에서 소폭 수정 / 국회의 국정감사 / 정치·행정 행위자도 자기이익을 추구할 수 있다고 본다.",
+        "사회 집단의 구성이 관료제에 반영되어 다양한 요구에 대한 대응성이 높아지는 것 / 국회의 국정감사 / 정치·행정 행위자도 자기이익을 추구할 수 있다고 본다.",
+        "정책의 수용성과 대응성 향상 / 국회의 국정감사 / 정치·행정 행위자도 자기이익을 추구할 수 있다고 본다.",
+        "기존 정책에서 소폭 수정 / 기존 정책에서 소폭 조정하며 대안을 비교 / 의사결정 권한이 상층부에 집중"
+      ],
+      "answer": 0,
+      "explanation": "정답 대응은 (가) 기존 정책에서 소폭 수정, (나) 국회의 국정감사, (다) 정치·행정 행위자도 자기이익을 추구할 수 있다고 본다.이다.",
+      "sourceBasis": "설명-정답 교차검증을 통과한 원본 단일 문항만 재조합한 source-grounded 복합 진단 문항",
+      "estimatedTimeSec": 130,
+      "date": "2026-12-17",
+      "packId": "daily_general_admin_2026_12_17",
+      "sourceQuestionIds": [
+        "nga-2026-08-03-032",
+        "nga_20260809_040",
+        "exp002_035"
+      ]
+    }
+  ]
+}
